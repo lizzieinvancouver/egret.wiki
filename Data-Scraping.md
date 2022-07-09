@@ -1,4 +1,3 @@
-##Our seed germination meta-analysis is officially underway! So let's start scraping some data!
 
 ## I Getting Started
 1. A list of papers to scrape can be found in the source tab of: data/oegres.xlsx
