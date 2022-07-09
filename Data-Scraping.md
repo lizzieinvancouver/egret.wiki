@@ -1,0 +1,27 @@
+Our seed germination meta-analysis is officially underway! 
+
+## I Getting Started
+1. A list of papers to scrape can be found in the source tab of: data/oegres.xlsx
+     - Papers will be assigned in the "scraped.by" column
+2. The pdf's of papers are in the Oegres Google drive folder
+
+## II Take screenshots of relevant figures
+1. Some figures have already been extracted and named, so check the Google drive figures folder first
+2. To help with data extraction, I recommend zooming into figures and taking screenshots of larger versions of each figure
+3. Figures can be names as "studyID_Fig#" for example, "Bae_Fig1.png"
+4. Figures can be saved in the Figures folder of the Google drive, but should not be pushed to the repo
+
+## III To extract the data, we are using Fiji (previously called ImageJ)
+1. Fiji can be downloaded from [here](https://imagej.net/software/fiji/)
+2. To calibrate the image scale, you will have to download the Figure_calibration.class file
+3. Move the Figure_calibration file to a known location on your computer
+4. In Fiji, go to Plugins >> Install plugin >> Find the Figure_calibration file and follow the prompts to install it
+
+## IV How to scrape data
+Summarize the steps outlined in the [OSPREE how to scrape data tutorial video]:(https://github.com/lizzieinvancouver/ospree/blob/master/notes/howtoscrape/Data%20Scraping%20Tutorial.mp4)
+1. Using the square tool, draw a rectangle with the limits aligning with known values on the x and y axis (for example, the lower left corning would start at 0,0 for most figures)
+2. Calibrate the figure: plugins >> Figure calibration >> enter the axes values in the resulting box (you can double check that they appear correct by moving the cursor around the figure and watching the values below the tool bar
+3. Using the point tool (cluster of stars), you can select each data point of interest
+4. To get the values: Analyze >> measure
+5. Copy these values into the scratch tab of your excel file
+
