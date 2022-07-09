@@ -3,6 +3,7 @@
 1. A list of papers to scrape can be found in the source tab of: data/oegres.xlsx
      - Papers will be assigned in the "scraped.by" column
 2. The pdf's of papers are in the Oegres Google drive folder
+3. We have decided to not scrape data from crop species, this was decided after abstracts were screened, so we will have to check as we go.
 
 ## II Take screenshots of relevant figures
 1. Some figures have already been extracted and named, so check the Google drive figures folder first
