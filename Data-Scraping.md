@@ -12,7 +12,7 @@
 
 ## III To extract the data, we are using Fiji (previously called ImageJ)
 1. Fiji can be downloaded from [here](https://imagej.net/software/fiji/)
-2. To calibrate the image scale, you will have to download the Figure_calibration.class file
+2. To calibrate the image scale, you will have to download the Figure_calibration.class file found in the Google drive folder
 3. Move the Figure_calibration file to a known location on your computer
 4. In Fiji, go to Plugins >> Install plugin >> Find the Figure_calibration file and follow the prompts to install it
 
