@@ -17,13 +17,13 @@
 4. In Fiji, go to Plugins >> Install plugin >> Find the Figure_calibration file and follow the prompts to install it
 
 ## IV How to scrape data
-Summarize the steps outlined in the [OSPREE how to scrape data tutorial video](https://github.com/lizzieinvancouver/ospree/blob/master/notes/howtoscrape/Data%20Scraping%20Tutorial.mp4)
+To briefly summarize the steps outlined in the [OSPREE how to scrape data tutorial video](https://github.com/lizzieinvancouver/ospree/blob/master/notes/howtoscrape/Data%20Scraping%20Tutorial.mp4)
 1. Using the square tool, draw a rectangle with the limits aligning with known values on the x and y axis (for example, the lower left corning would start at 0,0 for most figures)
 2. Calibrate the figure: plugins >> Figure calibration >> enter the axes values in the resulting box (you can double check that they appear correct by moving the cursor around the figure and watching the values below the tool bar
 3. Using the point tool (cluster of stars), you can select each data point of interest
 4. To get the values: Analyze >> measure
 5. Copy these values into the scratch tab of your excel file
-6. To extract the error, you will have to measure the values of the top (or bottom) of the error and take the difference from the mean (ie the value that is +/- the mean)
+6. To extract the error, you will have to measure the values of the top (or bottom) of the error bar and take the difference from the mean (ie the value that is +/- the mean)
 
 ## V A few useful shortcuts (for mac at least)
 1. To undo a point: shift+command + select the point with your cursor
