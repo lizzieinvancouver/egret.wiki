@@ -7,7 +7,7 @@
 
 ## II Take screenshots of relevant figures
 1. Some figures have already been extracted and named, so check the Google drive figures folder first
-2. To help with data extraction, I recommend zooming into figures and taking screenshots of larger versions of each figure
+2. When taking screenshots of figures data extraction, zoom into figures and take the largest versions of each figure possible -- this will provide more accurate data for us. 
 3. Figures can be names as "studyID_Fig#" for example, "Bae_Fig1.png"
 4. Figures can be saved in the Figures folder of the Google drive, but should not be pushed to the repo
 
@@ -18,7 +18,7 @@
 4. In Fiji, go to Plugins >> Install plugin >> Find the Figure_calibration file and follow the prompts to install it
 
 ## IV How to scrape data
-To briefly summarize the steps outlined in the [OSPREE how to scrape data tutorial video](https://github.com/lizzieinvancouver/ospree/blob/master/notes/howtoscrape/Data%20Scraping%20Tutorial.mp4)
+To briefly summarize the steps outlined in the [OSPREE how to scrape data tutorial video](https://github.com/lizzieinvancouver/ospree/blob/master/notes/howtoscrape/Data%20Scraping%20Tutorial.mp4). Remember to make the figures LARGE when using Fiji, this will let you more accurately extract data from the figures. 
 1. Using the square tool, draw a rectangle with the limits aligning with known values on the x and y axis (for example, the lower left corning would start at 0,0 for most figures)
 2. Calibrate the figure: plugins >> Figure calibration >> enter the axes values in the resulting box (you can double check that they appear correct by moving the cursor around the figure and watching the values below the tool bar
 3. Using the point tool (cluster of stars), you can select each data point of interest
