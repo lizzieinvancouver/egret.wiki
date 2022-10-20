@@ -8,7 +8,7 @@
 ## II Take screenshots of relevant figures
 1. Some figures have already been extracted and named, so check the Google drive figures folder first
 2. When taking screenshots of figures data extraction, zoom into figures and take the largest versions of each figure possible -- this will provide more accurate data for us. 
-3. Figures can be names as "studyID_Fig#" for example, "Bae_Fig1.png"
+3. Figures can be names as "studyID_Fig#" for example, "Bae09_Fig1.png"
 4. Figures can be saved in the Figures folder of the Google drive, but should not be pushed to the repo
 
 ## III To extract the data, we are using Fiji (previously called ImageJ)
