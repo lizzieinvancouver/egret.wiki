@@ -4,6 +4,9 @@ It would be great at the end of the week to have the following:
 * [Do the small things we should do](https://github.com/lizzieinvancouver/egret/issues/7)
 * Have a first pass at answering: How similar are cues between juveniles and adults? 
 * Have some ideas of how bad the models will be and think on what to do about it ...
+* Read up on germination models (see new drive folder) and discuss -- WEDNESDAY!
+* Clean data started and in happy progress
+* List of other data we may want (climate etc.)
 * Look at studyID x species overlap (can we separate these effects?)
 
 ## EGRET takes off! Retreat Day 1: Morning ... questions/hypotheses/tasks
