@@ -1,0 +1,1 @@
+## EGRET takes off! Retreat Day 1: Morning ... questions/hypotheses/tasks
