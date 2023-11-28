@@ -31,6 +31,7 @@ Somewhat ignoring exact metrics of germination that we're talking about for now.
 7. How does germination vary within species across a range? What about species/population/individual variation?
 8. Thinking about simulations (maybe from our results) to connect germination to fitness?
 9. Concept paper: How should germination cue studies be done. ... measure fitness (but then maybe we need to scrape all the competition studies -- oy). 
+10. Relating to 5 (concept paper): How similar are temperature ranges in OSPREE for chilling to EGRET cold strat (and etc.) -- what is the range tested? And what is efficiency of different temperatures?
 
 ### Major cues are ... 
 1. cold strat
