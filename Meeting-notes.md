@@ -10,7 +10,7 @@ It would be great at the end of the week to have the following:
 * Look at studyID x species overlap (can we separate these effects?)
 
 ## Retreat Day 2.5
-I say 2.5 as yesterday was a travel day and today is day 3
+_I say 2.5 as it's actually day 3 as I type, but yesterday was a travel day_
 
 Things to cover at noon meeting
 * Modeling questions (also literature questions)
