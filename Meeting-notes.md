@@ -12,12 +12,31 @@ It would be great at the end of the week to have the following:
 ## Retreat Day 2.5
 _I say 2.5 as it's actually day 3 as I type, but yesterday was a travel day_
 
-Things to cover at noon meeting
+Things we covered at noon meeting
 * Modeling questions (also literature questions)
 * Compare visualizations and findings from 8 studies work
 * Check the data entry for your TWO studies 
 * Next steps
-* Don't forget: WhereDataCodeLive
+* Don't forget: WhereDataCodeLive ... which is partly gone. Lizzie will see if Harvard can track down anything. 
+
+* What is storage vs warm strat vs after-ripening (storage is how long they stored it for forestry studies etc., not really treatment) -- after-ripening is basically storage
+* picking out control for each study seems necessary
+* use Baskin data to toss out a bunch of studies (PD vs MPD) 
+* use respvar to toss out lots of data
+* Or use data to test the dormancy class idea -- paper on continuous responses vs categorical? (ND seeds should not respond to cold treatments, whereas MPD species should be responsive) 
+* convert to chill hours or such and convert days to degree days? Thinking of a cold stratification as a continuous variable is novel. 
+
+* germ response as a task to standardize
+* germ duration -- can we use this to get to convert days to degree days? 
+* how many studies do we have the curves for? (Time courses) 
+
+* dormancy classes from Willis (Charlie Willis runs the Baskin database now): Frederik
+* other datasets on germination?
+* look at respvar -- how often do have time courses? Lizzie starts, then Deirdre, then Dan tomorrow morning
+* go back to papers and see if they report a type of dormancy? Deirdre 
+* UFS handbook for germinating woody spp. and Idaho Native Plants info ... and we need European equivalent (Rudolfph & Leak FS handbook)
+* And do searches on OSPREE spp. 
+* how many papers by the Baskins?
 
 ## EGRET takes off! Retreat Day 1: Afternoon ... updates on tasks and cleaning issues discussion
 
