@@ -9,6 +9,37 @@ It would be great at the end of the week to have the following:
 * List of other data we may want (climate etc.)
 * Look at studyID x species overlap (can we separate these effects?)
 
+## Retreat Day 2.5
+I say 2.5 as yesterday was a travel day and today is day 3
+
+Things to cover at noon meeting
+* Modeling questions (also literature questions)
+* Compare visualizations and findings from 8 studies work
+* Check the data entry for your TWO studies 
+* Next steps
+* Don't forget: WhereDataCodeLive
+
+## EGRET takes off! Retreat Day 1: Afternoon ... updates on tasks and cleaning issues discussion
+
+* We have 341 spp currently; the phylogeny we pulled is missing genetic info on 61 spp. and missing 3 genera! Missing `Alstroemeria, Erblichia, Porteresia`
+* Only 26 species occur across more than one paper... And one of those is Northern wild rice. So, give up on species vs. study ID it feels like (arghhh). 
+* Lizzie looked at the folder and wants to fix it.
+
+## EGRET takes off! Retreat Day 1: Updates on ideas/hypotheses (group meeting)
+
+* Where to bump up against the real seed people is dormancy classes: something that doesn't respond to chilling is classified as 'non-dormant' or 'physiological dormancy' ... if this is true, it should show up in the data. We can read about the history of the dormancy classes in the Baskin & Baskin book. 
+* Non-dormant is a term applied at the species level (or maybe eco-types sometimes). There is a term for endo- and eco-dormancy (maybe quiescent?). 
+* Do they have the same issue as chilling and forcing as a model: Seed germination have a better sense of the underlying physiology of seed dormancy (compared to leaf phenology people) that is happening with GA/ABA stuff.
+* We should be thinking through alternative modeling approaches that fit with germination models. Baskin canon says all germination studies should report 3 things: max germination, germination rate, some metric of spread. 
+* How to use DRC? You cannot have dormant and non-dormant species together, it breaks a regular DRC. Sort of like a hurdle model (look up my hurdle model code). 
+* We should calculate chill hours for adult/juvenile question. And Frederik wants one that includes freezing temperatures. 
+* Concept paper: Thinking about soil temperature variation being lower has maybe led to lower thoughts on thinking about variation in stratification temperatures ... and predictions on forecasting of climate change impacts on soil temperature (Dan seems to think a lot on this). Prediction is that chilling temperature variation in OSPREE is much higher than stratification temperature variation in EGRET -- because OSPREE is trying harder to look at this variation. 
+* How is warm strat different than germination temperature? We don't know. 
+* Seeds can re-enter dormancy through high temperatures ... 
+* Photoperiod etc. is less relevant to seed germination people than light/no light.
+* Simulate data and then try to fit different models .... 
+* Does the seed environment select for the same type of cues as the bud? (Juvenile/adult question) Dan predicts OSPREE species will have some cold stratification requirements (but dispersal time of seeds will also matter). 
+
 ## EGRET takes off! Retreat Day 1: Morning ... questions/hypotheses/tasks
 
 ### What questions (and hypotheses) do we dream of addressing? 
@@ -64,23 +95,3 @@ Visualizations!
 * Graphs and maps of all other treatments (Deirdre) 
 * Dive in on some studies see [issue 8](https://github.com/lizzieinvancouver/egret/issues/8) 
 
-## EGRET takes off! Retreat Day 1: Afternoon ... updates on tasks and cleaning issues discussion
-
-* We have 341 spp currently; the phylogeny we pulled is missing genetic info on 61 spp. and missing 3 genera! Missing alstroemeria, Erblichia, Porteresia
-* Only 26 species occur across more than one paper... And one of those is Northern wild rice. So, give up on species vs. study ID it feels like (arghhh). 
-* Lizzie looked at the folder and wants to fix it.
-
-## EGRET takes off! Retreat Day 1: Updates on ideas/hypotheses (group meeting)
-
-* Where to bump up against the real seed people is dormancy classes: something that doesn't respond to chilling is classified as 'non-dormant' or 'physiological dormancy' ... if this is true, it should show up in the data. We can read about the history of the dormancy classes in the Baskin & Baskin book. 
-* Non-dormant is a term applied at the species level (or maybe eco-types sometimes). There is a term for endo- and eco-dormancy (maybe quiescent?). 
-* Do they have the same issue as chilling and forcing as a model: Seed germination have a better sense of the underlying physiology of seed dormancy (compared to leaf phenology people) that is happening with GA/ABA stuff.
-* We should be thinking through alternative modeling approaches that fit with germination models. Baskin canon says all germination studies should report 3 things: max germination, germination rate, some metric of spread. 
-* How to use DRC? You cannot have dormant and non-dormant species together, it breaks a regular DRC. Sort of like a hurdle model (look up my hurdle model code). 
-* We should calculate chill hours for adult/juvenile question. And Frederik wants one that includes freezing temperatures. 
-* Concept paper: Thinking about soil temperature variation being lower has maybe led to lower thoughts on thinking about variation in stratification temperatures ... and predictions on forecasting of climate change impacts on soil temperature (Dan seems to think a lot on this). Prediction is that chilling temperature variation in OSPREE is much higher than stratification temperature variation in EGRET -- because OSPREE is trying harder to look at this variation. 
-* How is warm strat different than germination temperature? We don't know. 
-* Seeds can re-enter dormancy through high temperatures ... 
-* Photoperiod etc. is less relevant to seed germination people than light/no light.
-* Simulate data and then try to fit different models .... 
-* Does the seed environment select for the same type of cues as the bud? (Juvenile/adult question) Dan predicts OSPREE species will have some cold stratification requirements (but dispersal time of seeds will also matter). 
