@@ -9,6 +9,10 @@ It would be great at the end of the week to have the following:
 * List of other data we may want (climate etc.)
 * Look at studyID x species overlap (can we separate these effects?)
 
+## Retreat Day 4
+
+We started [a list of our major questions](https://github.com/lizzieinvancouver/egret/wiki/Questions). For one of these we need more data on our OSPREE species. So we're working on reaching out to seed folks and looking up Baskin ref papers for our species (along with searching for new papers using exact species names).
+
 ## Retreat Day 2.5
 _I say 2.5 as it's actually day 3 as I type, but yesterday was a travel day_
 
