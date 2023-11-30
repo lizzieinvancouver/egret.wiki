@@ -19,24 +19,28 @@ Things we covered at noon meeting
 * Next steps
 * Don't forget: WhereDataCodeLive ... which is partly gone. Lizzie will see if Harvard can track down anything. 
 
+Discussion points ... 
 * What is storage vs warm strat vs after-ripening (storage is how long they stored it for forestry studies etc., not really treatment) -- after-ripening is basically storage
+* germ duration -- can we use this to get to convert days to degree days? 
+* go back to papers and see if they report a type of dormancy? (Random thought by Lizzie)
+
+How can we slim down the data or make a good plan?
 * picking out control for each study seems necessary
+* We could do searches on OSPREE spp. if we really want to answer our query (we only have 20 overlapping spp now). 
 * use Baskin data to toss out a bunch of studies (PD vs MPD) 
-* use respvar to toss out lots of data
+* use respvar to toss out lots of data (see issue #10)
 * Or use data to test the dormancy class idea -- paper on continuous responses vs categorical? (ND seeds should not respond to cold treatments, whereas MPD species should be responsive) 
 * convert to chill hours or such and convert days to degree days? Thinking of a cold stratification as a continuous variable is novel. 
 
-* germ response as a task to standardize
-* germ duration -- can we use this to get to convert days to degree days? 
-* how many studies do we have the curves for? (Time courses) 
 
-* dormancy classes from Willis (Charlie Willis runs the Baskin database now): Frederik
-* other datasets on germination?
-* look at respvar -- how often do have time courses? Lizzie starts, then Deirdre, then Dan tomorrow morning
-* go back to papers and see if they report a type of dormancy? Deirdre 
+
+To do next ... 
+* germ response as a task to standardize -- see issue #10 ... look at respvar -- how often do have time courses? Lizzie starts, then Deirdre, then Dan tomorrow morning
+* how many studies do we have the curves for? (Time courses) Deirdre is on it ... 
+* dormancy classes from Willis (Charlie Willis runs the Baskin database now): Frederik on it. 
+* other datasets on germination? New wiki on this topic! 
 * UFS handbook for germinating woody spp. and Idaho Native Plants info ... and we need European equivalent (Rudolfph & Leak FS handbook)
-* And do searches on OSPREE spp. 
-* how many papers by the Baskins?
+* how many papers by the Baskins? NONE! We think this is because they never say anything related to time in the abstracts perhaps ... 
 
 ## EGRET takes off! Retreat Day 1: Afternoon ... updates on tasks and cleaning issues discussion
 
