@@ -114,3 +114,5 @@ Visualizations!
 * Graphs and maps of all other treatments (Deirdre) 
 * Dive in on some studies see [issue 8](https://github.com/lizzieinvancouver/egret/issues/8) 
 
+## Useful resources:
+*[Baskin Dormancy Database](https://docs.google.com/spreadsheets/d/e/2PACX-1vQT6PoytQP3NP5RyoMb3zSXxoMmNj6rdkkyTv5CjE-jdqeovJJcEVr8OGND_L9P0nvYgdcepDACL8HX/pubhtml)
