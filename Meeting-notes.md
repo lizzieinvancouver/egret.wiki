@@ -33,12 +33,11 @@ How can we slim down the data or make a good plan?
 * convert to chill hours or such and convert days to degree days? Thinking of a cold stratification as a continuous variable is novel. 
 
 
-
 To do next ... 
 * germ response as a task to standardize -- see issue #10 ... look at respvar -- how often do have time courses? Lizzie starts, then Deirdre, then Dan tomorrow morning
 * how many studies do we have the curves for? (Time courses) Deirdre is on it ... 
 * dormancy classes from Willis (Charlie Willis runs the Baskin database now): Frederik on it. 
-* other datasets on germination? New wiki on this topic! 
+* other datasets on germination? [New wiki on this!](https://github.com/lizzieinvancouver/egret/wiki/Seed-propagation-resources)
 * UFS handbook for germinating woody spp. and Idaho Native Plants info ... and we need European equivalent (Rudolfph & Leak FS handbook)
 * how many papers by the Baskins? NONE! We think this is because they never say anything related to time in the abstracts perhaps ... 
 
