@@ -18,7 +18,7 @@ How to clean is a decision process! There's no right or wrong way, but there is 
 * Add your name and when you started on it towards the top of the file if you are currently in charge of the file. If your starter file has code, feel free to add/delete/move the code to make the file maximally organized and easy to read.
 * Comment your code well! So others can understand it.  
 
-Parsing down the data into more common groups and/or continuous data:
+## Parsing down the data into more common groups and/or continuous data:
 * For numerical data, Take the mean (in your new column) for ranges and continuous values that have error -- **but tell us if you think this is not a good approach**! It may not be if we are losing too much important information. 
 * For categorical data, you likely will need help on how to parse it down. 
 * As you work on this, you should probably get estimates of how often you see certain types of entries etc. (for example, [there is one already for respvar](https://github.com/lizzieinvancouver/egret/issues/10)). This will help us decide how to decide how to clean things. 
@@ -27,3 +27,5 @@ Parsing down the data into more common groups and/or continuous data:
 
 1. Ask your question on a git issue. We have an overview [issue](https://github.com/lizzieinvancouver/egret/issues/14) and you may want to set up your own NEW issue (for example, [there is one already for respvar](https://github.com/lizzieinvancouver/egret/issues/10))
 2. Ask at lab meeting!
+
+[Link to repo we cleaned a while ago: OSPREE](https://github.com/lizzieinvancouver/ospree/tree/master/analyses/cleaning)
