@@ -19,3 +19,8 @@ How to clean is a decision process! There's no right or wrong way, but there is 
 
 * For numerical data, Take the mean (in your new column) for ranges and continuous values that have error -- but tell us if you think this is not a good approach!
 * For categorical data, you likely will need help on how to parse it down. 
+
+## How to get help.
+
+1. Ask your question on a git issue. We have an overview [issue](https://github.com/lizzieinvancouver/egret/issues/14) and you may want to set up your own NEW issue (for example, [there is one already for respvar](https://github.com/lizzieinvancouver/egret/issues/10))
+2. Ask at lab meeting!
