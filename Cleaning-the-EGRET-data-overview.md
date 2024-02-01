@@ -13,12 +13,15 @@ How to clean is a decision process! There's no right or wrong way, but there is 
 ## How we will do things ...
 * Use camel case (first word starts with lowercase, words after start with capital). 
 * main dataframe is called d ... 
-* Use base R when possible!
+* Use base R when possible! 
 * Use the file naming given and always RUN your code before you commit it (and commit every day). 
-* Add your name and when you started on it towards the top of the file. 
+* Add your name and when you started on it towards the top of the file if you are currently in charge of the file. If your starter file has code, feel free to add/delete/move the code to make the file maximally organized and easy to read.
+* Comment your code well! So others can understand it.  
 
+Parsing down the data into more common groups and/or continuous data:
 * For numerical data, Take the mean (in your new column) for ranges and continuous values that have error -- but tell us if you think this is not a good approach!
 * For categorical data, you likely will need help on how to parse it down. 
+* As you work on this, you should probably get estimates of how often you see certain types of entries etc. (for example, [there is one already for respvar](https://github.com/lizzieinvancouver/egret/issues/10)). This will help us decide how to decide how to clean things. 
 
 ## How to get help.
 
