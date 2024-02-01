@@ -19,7 +19,7 @@ How to clean is a decision process! There's no right or wrong way, but there is 
 * Comment your code well! So others can understand it.  
 
 Parsing down the data into more common groups and/or continuous data:
-* For numerical data, Take the mean (in your new column) for ranges and continuous values that have error -- but tell us if you think this is not a good approach!
+* For numerical data, Take the mean (in your new column) for ranges and continuous values that have error -- **but tell us if you think this is not a good approach**! It may not be if we are losing too much important information. 
 * For categorical data, you likely will need help on how to parse it down. 
 * As you work on this, you should probably get estimates of how often you see certain types of entries etc. (for example, [there is one already for respvar](https://github.com/lizzieinvancouver/egret/issues/10)). This will help us decide how to decide how to clean things. 
 
