@@ -2,5 +2,18 @@ It's time to dive in on EGRET cleaning (get it, it's like a bird diving?)! This 
 
 ## Where do we organize cleaning files? 
 
-Most cleaning files belong in analyses/cleaning
+Most cleaning files belong in analyses/cleaning. The main file we will source all other files is: `cleanAll.R`
 
+Two levels of cleaning:
+1. Clean the column to the way everyone wants it: clean up typos and errors, but leave it as character format. You can change the entries in the column for this.
+2. You make a new column based on the column of cleaning that makes some decisions (for example, you take the mean of a range given or you make it numeric). For the renaming: use camel case (so column `germ.temp` would be cleaned as in 1. and then a new column `germTemp`)
+
+## How we will do things ...
+* Use camel case (first word starts with lowercase, words after start with capital). 
+* main dataframe is called d ... 
+* Use base R when possible!
+* Use the file naming given and always RUN your code before you commit it (and commit every day). 
+* Add your name and when you started on it towards the top of the file. 
+
+* For numerical data, Take the mean (in your new column) for ranges and continuous values that have error -- but tell us if you think this is not a good approach!
+* For categorical data, you likely will need help on how to parse it down. 
