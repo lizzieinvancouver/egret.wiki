@@ -2,11 +2,13 @@ It's time to dive in on EGRET cleaning (get it, it's like a bird diving?)! This 
 
 ## Where do we organize cleaning files? 
 
-Most cleaning files belong in analyses/cleaning. The main file we will source all other files is: `cleanAll.R`
+Most cleaning files belong in analyses/cleaning. The main file we will source all other files is: `cleanAll.R` You will be assigned a cleaning task and (likely) an associated R cleaning file. Most files clean one column. 
 
-Two levels of cleaning:
+We aim for TWO levels of cleaning:
 1. Clean the column to the way everyone wants it: clean up typos and errors, but leave it as character format. You can change the entries in the column for this.
 2. You make a new column based on the column of cleaning that makes some decisions (for example, you take the mean of a range given or you make it numeric). For the renaming: use camel case (so column `germ.temp` would be cleaned as in 1. and then a new column `germTemp`)
+
+How to clean is a decision process! There's no right or wrong way, but there is likely a BEST way for our design and hypotheses, so you'll need to bring your questions on how to clean to us (see below). 
 
 ## How we will do things ...
 * Use camel case (first word starts with lowercase, words after start with capital). 
