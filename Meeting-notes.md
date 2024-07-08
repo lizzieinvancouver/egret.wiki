@@ -9,13 +9,13 @@
 * We discussed light needs for seeds (may need to clean photoperiod column if we want photoperiod) or we may want to know light or dark
 * Percent germination curves versus extracted highest germination (% germination on last day of time course) and we need to know what germination response we want ... 
 
-Treatments we care about:
-Forcing, which is incubation or germination temperature
-Cold treatments
+**Treatments we care about:**
+* Forcing, which is incubation or germination temperature
+* Cold treatments
 
-Tasks we decided we need to do -- I just made issues for all of them.
+**Tasks we decided we need to do** -- I just made issues for all of them.
 
-Tasks we may want to do:
+**Tasks we may want to do:**
 * Sequential treatments ... can we flag them?
 * Subset to PD for some analyses (or unknown)? (Or show that these classes are not so critical). 
 * Scrape for term Baskin mentions in paper, especially in Methods? 
