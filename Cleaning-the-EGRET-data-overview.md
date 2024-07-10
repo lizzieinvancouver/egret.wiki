@@ -23,6 +23,13 @@ How to clean is a decision process! There's no right or wrong way, but there is 
 * For categorical data, you likely will need help on how to parse it down. 
 * As you work on this, you should probably get estimates of how often you see certain types of entries etc. (for example, [there is one already for respvar](https://github.com/lizzieinvancouver/egret/issues/10)). This will help us decide how to decide how to clean things. 
 
+## Column naming conventions 
+* New corrected columns have camel case in their names (except for one word columns, like chemical which becomes chemicalCor) 
+* Camelcase means cleaned (corrected)
+* Add 'Gen' for when you are way simplifying down a variety of things (e.g., making all the different types of scarification into `chemical' or `mechanical') 
+* Add `Spe' for when you are changing the data by grouping things (but groups are finer than Gen)
+
+
 ## How to get help.
 
 1. Ask your question on a git issue. We have an overview [issue](https://github.com/lizzieinvancouver/egret/issues/14) and you may want to set up your own NEW issue (for example, [there is one already for respvar](https://github.com/lizzieinvancouver/egret/issues/10))
