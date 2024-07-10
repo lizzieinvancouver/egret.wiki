@@ -28,7 +28,7 @@ How to clean is a decision process! There's no right or wrong way, but there is 
 * Camelcase means cleaned (corrected)
 * Add 'Gen' for when you are way simplifying down a variety of things (e.g., making all the different types of scarification into `chemical' or `mechanical') 
 * Add `Spe' for when you are changing the data by grouping things (but groups are finer than Gen)
-
+* Side note: We unfortunately did not exactly follow this convention for cleaning latitude and longitude so the original columns include cases where we found the lat long based on grabbing lat long from the internet etc. for the location where they said they collected seeds. 
 
 ## How to get help.
 
