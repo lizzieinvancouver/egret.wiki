@@ -21,6 +21,9 @@
 * Scrape for term Baskin mentions in paper, especially in Methods? 
 
 
+## Retreat Day 4:
+We have been talking about how to subset down to things that vary. I put the notes in [an issue](https://github.com/lizzieinvancouver/egret/issues/43).
+
 # EGRET takes off! Retreat 1
 
 It would be great at the end of the week to have the following:
