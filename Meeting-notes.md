@@ -1,6 +1,6 @@
 # EGRET in the air, swooping around! Retreat 2
 
-## Retreat Day 1:
+## Retreat Day 1 (8 July 2024):
 
 **Reviewing questions ...**
 * How much variability is there within species and within dormancy category?
@@ -20,8 +20,32 @@
 * Subset to PD for some analyses (or unknown)? (Or show that these classes are not so critical). 
 * Scrape for term Baskin mentions in paper, especially in Methods? 
 
+## Retreat Day 3 (10 July 2024):
 
-## Retreat Day 4:
+**Tasks (ones Lizzie got off giant post-it)**
+4. Get MGT and look at plots of percent germination data (DL) -- falls under [existing issue 28](https://github.com/lizzieinvancouver/egret/issues/28) and see also issue 25
+5. Update species numbers across databases for dorm classes (Mao, see [issue 31](https://github.com/lizzieinvancouver/egret/issues/31))
+6. Worry over response variable (long-term [issue 33](https://github.com/lizzieinvancouver/egret/issues/33))
+	- % germination OR convert % to seeds germinated and include total seeds in model
+	- MGT
+	- We expect similar responses for MGT and % germination
+7. Supra-optimal germination temperatures? Dan is working on this, [see issue 40](https://github.com/lizzieinvancouver/egret/issues/40)
+8. _Lizzie did not write this down yet_
+9. Look at how different treatments were applied to species of different dormancy classes, including number of treatments and treatment presence (is there a treatment or an NA?) -- Mao with study design help.
+10. Check Fagus data in EGRET and USDA, and also read up on Fagus in Baskin sq and in USDA (use this as chance to confirm that USDA data was scraped well), see [issue 45](https://github.com/lizzieinvancouver/egret/issues/45)
+11. Move OSPREE model to EGRET (done, we move the phylogeny model)
+12. Fix column names (Lizzie, done)
+13. Finalize for now the cleaning folder and cleaning scripts (Lizzie) --[issue 4](https://github.com/lizzieinvancouver/egret/issues/49)
+
+
+**We also reviewed our three questions **
+
+Q1: Dream would be a mu plot with effect size on x axis and things like chill, germ temp, storage, warm Strat on y axis. Thought was species would not be normally distributed always though as for scarification and warm Strat it might vary for species in certain dormancy classes. 
+Q2: We did not discuss as it seemed like it would come out of other work.
+Q3: We said we'd fit two separate models to start (for seed germination data and for leafout data) and then extract posteriors and try to compare. (Possibly more notes on giant post-it.)
+
+
+## Retreat Day 4 (11 July 2024):
 We have been talking about how to subset down to things that vary. I put the notes in [an issue](https://github.com/lizzieinvancouver/egret/issues/43).
 
 # EGRET takes off! Retreat 1
