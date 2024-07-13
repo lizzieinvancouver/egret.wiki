@@ -23,6 +23,9 @@
 ## Retreat Day 3 (10 July 2024):
 
 **Tasks (ones Lizzie got off giant post-it)**
+1. Not sure (not on the page Lizzie wrote managed to write down before we left Saturna)
+2. Not sure (not on the page Lizzie wrote managed to write down before we left Saturna)
+3. Not sure (not on the page Lizzie wrote managed to write down before we left Saturna)
 4. Get MGT and look at plots of percent germination data (DL) -- falls under [existing issue 28](https://github.com/lizzieinvancouver/egret/issues/28) and see also issue 25
 5. Update species numbers across databases for dorm classes (Mao, see [issue 31](https://github.com/lizzieinvancouver/egret/issues/31))
 6. Worry over response variable (long-term [issue 33](https://github.com/lizzieinvancouver/egret/issues/33))
