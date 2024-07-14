@@ -41,10 +41,12 @@
 13. Finalize for now the cleaning folder and cleaning scripts (Lizzie) --[issue 4](https://github.com/lizzieinvancouver/egret/issues/49)
 
 
-**We also reviewed our three questions **
+**We also reviewed our three questions**
 
 Q1: Dream would be a mu plot with effect size on x axis and things like chill, germ temp, storage, warm Strat on y axis. Thought was species would not be normally distributed always though as for scarification and warm Strat it might vary for species in certain dormancy classes. 
+
 Q2: We did not discuss as it seemed like it would come out of other work.
+
 Q3: We said we'd fit two separate models to start (for seed germination data and for leafout data) and then extract posteriors and try to compare. (Possibly more notes on giant post-it.)
 
 
