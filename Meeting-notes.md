@@ -3,7 +3,8 @@
 ## Retreat Day 5 (12 July 2024)
 
 Saturna lighthouse Pub notes: 12 July 2024
-**We'll start meetings every other week, next meeting may be: Thursday, July 25th at noon PDT
+
+**We'll start meetings every other week, next meeting may be: Thursday, July 25th at noon PDT**
 - Mao is almost down with making a light/dark column and will update the issue
 - Mao also will check chemical cleaning file for far-red and also GA4 and GA5
 - Team provenance is Mao and Christophe; they will work on it and get back to us
