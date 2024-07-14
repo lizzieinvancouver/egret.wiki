@@ -1,24 +1,27 @@
 # EGRET in the air, swooping around! Retreat 2
 
-## Retreat Day 1 (8 July 2024):
+## Retreat Day 5 (12 July 2024)
 
-**Reviewing questions ...**
-* How much variability is there within species and within dormancy category?
-* Forecasting germination?
-* For question, `How similar are cues for seeds versus for leafout (juvenile vs adult)?' could we pull the chill/cold amount for highest germination and highest leafout (percent or earliest?) and correlate.
-* We discussed light needs for seeds (may need to clean photoperiod column if we want photoperiod) or we may want to know light or dark
-* Percent germination curves versus extracted highest germination (% germination on last day of time course) and we need to know what germination response we want ... 
+Saturna lighthouse Pub notes: 12 July 2024
+**We'll start meetings every other week, next meeting may be: Thursday, July 25th at noon PDT
+- Mao is almost down with making a light/dark column and will update the issue
+- Mao also will check chemical cleaning file for far-red and also GA4 and GA5
+- Team provenance is Mao and Christophe; they will work on it and get back to us
+- Christophe will also finishing cleaning a few scarification by editing cleaning/source/cleanScarification.R 
+- Christophe will finish clean coordinates issue and pass to Lizzie or Deirdre to check
+- Deirdre is overseeing data re-entry
+- Deirdre is also doing the phylogeny overview (see issue for what to plot)
+- Deirdre is also working on MGT
+- Deirdre will also take a Quick Look at cleangerminationyear and report back to Lizzie on what to do. 
+- Lizzie is doing the following: general cleaning in cleaning folder, checking Fredi's code for USDA cleaning, checking others code when asked, work on study design -- including interactions
+- Fredi is working on the Fagus issue some 
+- Fredi is also finalizing the vocab/figure issue with Justin
+- Fredi is also working on merging in USDA to EGRET and getting it set up and ready to run (ask Lizzie to look at it)
+- Fredi will also make plots of USDA data
+- And Fredi will count unique types of feces
 
-**Treatments we care about:**
-* Forcing, which is incubation or germination temperature
-* Cold treatments
-
-**Tasks we decided we need to do** -- I just made issues for all of them.
-
-**Tasks we may want to do:**
-* Sequential treatments ... can we flag them?
-* Subset to PD for some analyses (or unknown)? (Or show that these classes are not so critical). 
-* Scrape for term Baskin mentions in paper, especially in Methods? 
+## Retreat Day 4 (11 July 2024):
+We have been talking about how to subset down to things that vary. I put the notes in [an issue](https://github.com/lizzieinvancouver/egret/issues/43).
 
 ## Retreat Day 3 (10 July 2024):
 
@@ -50,8 +53,28 @@ Q2: We did not discuss as it seemed like it would come out of other work.
 Q3: We said we'd fit two separate models to start (for seed germination data and for leafout data) and then extract posteriors and try to compare. (Possibly more notes on giant post-it.)
 
 
-## Retreat Day 4 (11 July 2024):
-We have been talking about how to subset down to things that vary. I put the notes in [an issue](https://github.com/lizzieinvancouver/egret/issues/43).
+## Retreat Day 1 (8 July 2024):
+
+**Reviewing questions ...**
+* How much variability is there within species and within dormancy category?
+* Forecasting germination?
+* For question, `How similar are cues for seeds versus for leafout (juvenile vs adult)?' could we pull the chill/cold amount for highest germination and highest leafout (percent or earliest?) and correlate.
+* We discussed light needs for seeds (may need to clean photoperiod column if we want photoperiod) or we may want to know light or dark
+* Percent germination curves versus extracted highest germination (% germination on last day of time course) and we need to know what germination response we want ... 
+
+**Treatments we care about:**
+* Forcing, which is incubation or germination temperature
+* Cold treatments
+
+**Tasks we decided we need to do** -- I just made issues for all of them.
+
+**Tasks we may want to do:**
+* Sequential treatments ... can we flag them?
+* Subset to PD for some analyses (or unknown)? (Or show that these classes are not so critical). 
+* Scrape for term Baskin mentions in paper, especially in Methods? 
+
+
+
 
 # EGRET takes off! Retreat 1
 
