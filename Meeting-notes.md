@@ -37,7 +37,7 @@ We have been talking about how to subset down to things that vary. I put the not
 	- MGT
 	- We expect similar responses for MGT and % germination
 7. Supra-optimal germination temperatures? Dan is working on this, [see issue 40](https://github.com/lizzieinvancouver/egret/issues/40)
-8. _Lizzie did not write this down yet_
+8. Look at scarification/storage/warm strat variation and how much data on each we have.
 9. Look at how different treatments were applied to species of different dormancy classes, including number of treatments and treatment presence (is there a treatment or an NA?) -- Mao with study design help.
 10. Check Fagus data in EGRET and USDA, and also read up on Fagus in Baskin sq and in USDA (use this as chance to confirm that USDA data was scraped well), see [issue 45](https://github.com/lizzieinvancouver/egret/issues/45)
 11. Move OSPREE model to EGRET (done, we move the phylogeny model)
@@ -47,11 +47,21 @@ We have been talking about how to subset down to things that vary. I put the not
 
 **We also reviewed our three questions**
 
-Q1: Dream would be a mu plot with effect size on x axis and things like chill, germ temp, storage, warm Strat on y axis. Thought was species would not be normally distributed always though as for scarification and warm Strat it might vary for species in certain dormancy classes. 
+Q1: Dream would be a mu plot with effect size on x axis and things like chill, germ temp, storage, warm strat on y axis. Thought was species would not be normally distributed usually though as for scarification and warm strat it might vary for species in certain dormancy classes. We feel pretty confident that we can include chilling (duration and/or C, or chill portions) and germination temperature, but we need to look into (there should be issues on all of these now):
+* light/dark
+* scarification
+* warm start
+* storage (long discussion: is this a cue or not? Dan argued for not, especially when it is LONG, but Lizzie argued that it seems like it could be, especially when less than a year, and could just not be interpreted that way)
+* **We should add phylogeny to this question!**
 
 Q2: We did not discuss as it seemed like it would come out of other work.
 
-Q3: We said we'd fit two separate models to start (for seed germination data and for leafout data) and then extract posteriors and try to compare. (Possibly more notes on giant post-it.)
+Q3: We said we'd fit two separate models to start (for seed germination data and for leafout data) and then extract posteriors and try to compare (1) fit models for seeds and for budburst, 2) extract posteriors, plot 3) ponder next steps, we wrote). 
+
+We assume we can compare:
+* forcing to germ temperature
+* chilling and cold strat (but we also discussed looking at autumn temperature in the range and whether it correlates with effects of storage, if so we may want to consider: (cold strat + wet storage) ~ budburst chilling
+* photoperiod (budburst) and light/dark (seeds) MAYBE
 
 
 ## Retreat Day 1 (8 July 2024):
