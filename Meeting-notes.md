@@ -1,3 +1,16 @@
+# EGRET check-ins!
+
+## NEXT meeting is 12pm PDT on Friday, 2 August
+
+## 25 July 2024
+[Link to issues here](https://github.com/lizzieinvancouver/egret/issues)
+* Dan is prioritizing issues 15 and 60
+* Frederik is working on 52 (plot USDA) and could work on 45 and 54
+* Christophe is cleaning coordinates
+* Mao is working on 42 (photoperiod) and helping with 18 (which relates)
+* Lizzie is organizing major cleaning with Deirdre and working on studydesign code
+* Deirdre is organizing major cleaning with Lizzie and working on phylogeny
+
 # EGRET in the air, swooping around! Retreat 2
 
 ## Retreat Day 5 (12 July 2024)
