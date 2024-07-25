@@ -8,7 +8,7 @@
 * Frederik is working on 52 (plot USDA) and could work on 45 and 54
 * Christophe is cleaning coordinates
 * Mao is working on 42 (photoperiod) and helping with 18 (which relates)
-* Lizzie is organizing major cleaning with Deirdre and working on studydesign code
+* Lizzie is organizing major cleaning with Deirdre and working on studydesign code (issue 32)
 * Deirdre is organizing major cleaning with Lizzie and working on phylogeny
 
 # EGRET in the air, swooping around! Retreat 2
