@@ -1,6 +1,15 @@
 # EGRET check-ins!
 
-## NEXT meeting is 12pm PDT on Friday, 2 August
+## NEXT meeting is 12pm PDT on Thursday, 15 August
+Lizzie will NOT be at the meeting, so please take some quick notes here. 
+
+## 2 August 2024
+REMINDERS and topics from Lizzie:
+* How about an underscore before README? So _README.md for example.
+* Please follow camel case.
+
+Round robin of [issues](https://github.com/lizzieinvancouver/egret/issues)
+* Dan is closing out issue 60, and working on 15 (cleaning USDA)
 
 ## 25 July 2024
 [Link to issues here](https://github.com/lizzieinvancouver/egret/issues)
