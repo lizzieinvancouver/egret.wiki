@@ -5,11 +5,14 @@ Lizzie will NOT be at the meeting, so please take some quick notes here.
 
 ## 2 August 2024
 REMINDERS and topics from Lizzie:
-* How about an underscore before README? So _README.md for example.
+* How about an underscore before README? So _README.md for example. Thoughts? Concerns?
 * Please follow camel case.
+* Please embrace friendly lab reminders!
+* Please try to find the most relevant issue for things ... 
 
 Round robin of [issues](https://github.com/lizzieinvancouver/egret/issues)
-* Dan is closing out issue 60, and working on 15 (cleaning USDA)
+* Dan is closing out issue 60, and working on 15 (cleaning USDA; we need to organize issues, see also 20, 53 and I thought I saw another that Dan commented in) ... since you are corresponding with Justin, can you also take on oversight of issue 18
+* Deirdre: check in on issues 44 (chilling data entry) ...  17 (holding zone after meeting with Lizzie later), 62 (holding for Britany)
 
 ## 25 July 2024
 [Link to issues here](https://github.com/lizzieinvancouver/egret/issues)
