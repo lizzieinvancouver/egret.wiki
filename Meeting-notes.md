@@ -1,7 +1,10 @@
 # EGRET check-ins!
 
 ## NEXT meeting is 12pm PDT on Thursday, 15 August
-Lizzie will NOT be at the meeting, so please take some quick notes here. 
+Lizzie will NOT be at the meeting, so please take some quick notes. Her notes to help with the meeting are ...
+
+* We need to clearly write down the plan for fixing major issues in papers somewhere (and link to it here) as I am still failing to tell people what to do and it's holding up some issues. Deirdre, can you make sure this gets spelled out and communicated? I know Justin and Ken have some things they need help on related to this. 
+* Stuff I (Lizzie) did: tried to chime in on issues and I added notes/otherSourcesSearchDec2023.md and closed two issues, but not too much more just now. I will jump back into my tasks when back. 
 
 ## 2 August 2024
 REMINDERS and topics from Lizzie:
