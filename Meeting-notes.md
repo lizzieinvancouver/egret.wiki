@@ -1,8 +1,21 @@
 # EGRET check-ins!
 
-## NEXT meeting is 12pm PDT on Thursday, 15 August
-Lizzie will NOT be at the meeting, so please take some quick notes. Her notes to help with the meeting are ...
+## NEXT meeting is 12pm PDT on Thursday, 22 August
 
+## 15 August 2024
+It was a short meeting as many people are away. Updates are as follows:
+* Fredi worked on [issue 53](https://github.com/lizzieinvancouver/egret/issues/53)---updating code to clean USDA data and format it to be merged with the egret dataset.
+* Deirdre continued to work on cleaning the data and input folders ([issue 59](https://github.com/lizzieinvancouver/egret/issues/59))
+* Deirdre looked into [issue 26](https://github.com/lizzieinvancouver/egret/issues/26) regarding response variable units and noted what units are reported for germination rate data
+* Deirdre started a document with details on how data was scraped and what decisions were made, this can be found [here](https://github.com/lizzieinvancouver/egret/blob/main/notes/egretDataScraping.pdf). As part of this, I summarized the decisions made in [issue 14](https://github.com/lizzieinvancouver/egret/issues/14) and closed it while redirecting everyone to other related issues to use moving forward.
+
+Decisions: 
+* Fredi will look into adding his code to the repo and having it sourced in existing cleaning code that Dan pushed
+* Deirdre will continue to add to the notes on notes/egretDataScraping (which should also be renamed perhaps) 
+* Fredi and Dan will work on adding to the notes/egretDataScraping details on how the USDA data was cleaned
+* Deirdre will follow up with Selena and Justin about the data they are re-scraping, and Ken on the progress on cleaning chilling 
+
+Lizzie's pre-meeting reminders:
 * We need to clearly write down the plan for fixing major issues in papers somewhere (and link to it here) as I am still failing to tell people what to do and it's holding up some issues. Deirdre, can you make sure this gets spelled out and communicated? I know Justin and Ken have some things they need help on related to this. 
 * Stuff I (Lizzie) did: tried to chime in on issues and I added notes/otherSourcesSearchDec2023.md and closed two issues, but not too much more just now. I will jump back into my tasks when back. 
 
