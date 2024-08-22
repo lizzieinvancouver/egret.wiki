@@ -30,3 +30,8 @@ To briefly summarize the steps outlined in the [OSPREE how to scrape data tutori
 1. To undo a point: shift+command + select the point with your cursor
 2. To remove all points at once: shift + command + A
 3. To measure the points: command + M 
+
+## VI And what to do about data you need to fix
+1. Usually we clean data in R code, but every so often that is not possible. When that happens, assuming the data is from a study that you, or someone who is still in the lab scraped, then that individual should fix their own data file.
+2. Alternatively, if we need NEW data added, there are some files for that (currently data entered by Ken is: [missingData.csv](https://github.com/lizzieinvancouver/egret/blob/main/data/scrapedEgret/missingData.csv)) and [egret_SS.xlsx](https://github.com/lizzieinvancouver/egret/blob/main/data/scrapedEgret/egret_SS.xlsx) is added data. *You should check with Deirdre if you are altering/adding to one of these!*
+See also [this issue.](https://github.com/lizzieinvancouver/egret/issues/17)
