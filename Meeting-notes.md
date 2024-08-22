@@ -1,6 +1,7 @@
 # EGRET check-ins!
 
 ## NEXT meeting is Wednesday at 11am PDT on 28 August 
+See lab activities calendar for meetings thereafter, which are every other week ending on 4 December (and try to hold 10:30-11:30 though we plan to meet at 11am for now). 
 
 ## Thursday, 22 August 2024 (12pm PDT)
 
