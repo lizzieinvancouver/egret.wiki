@@ -1,6 +1,14 @@
 # EGRET check-ins!
 
-## NEXT meeting is 12pm PDT on Thursday, 22 August
+## NEXT meeting is Wednesday at 11am PDT on 28 August 
+
+## Thursday, 22 August 2024 (12pm PDT)
+
+* Dan closed an issue, is working on USDA cleaning. We discussed that Dan is not in charge of phenseed, but should finalize with Justin (probably #53 and 36) actual germination data. And don't forget! Taking backup on issue 18 and ready for more soon, when done with USDA issues.
+* Fredi is finishing some USDA issues related to cleaning (will finalize the code for Dan to source), then could work on 54 (plot USDA); and will have Lizzie look at some levels for USDA code. And then will tackle 41 (scarification).
+* Deirdre will put methods README in a docs/methods folder (pointing to all methods-related info). Also, we [made some notes on what to do with missing data here](https://github.com/lizzieinvancouver/egret/wiki/Data-Scraping). And she will check 6 for closing. 
+* Lizzie is working on helping close some issues, and getting major cleaning organized. She will also set up next meetings.
+
 
 ## 15 August 2024
 It was a short meeting as many people are away. Updates are as follows:
