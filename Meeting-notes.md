@@ -3,6 +3,8 @@
 ## NEXT meeting is Wednesday at 11am PDT on 28 August 
 See lab activities calendar for meetings thereafter, which are every other week ending on 4 December (and try to hold 10:30-11:30 though we plan to meet at 11am for now). 
 
+* Justin asked in issue 30 about to show natural scarification in his images. 
+
 ## Thursday, 22 August 2024 (12pm PDT)
 
 * Dan closed an issue, is working on USDA cleaning. We discussed that Dan is not in charge of phenseed, but should finalize with Justin (probably #53 and 36) actual germination data. And don't forget! Taking backup on issue 18 and ready for more soon, when done with USDA issues.
