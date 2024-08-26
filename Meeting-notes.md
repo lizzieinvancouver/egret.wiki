@@ -4,6 +4,7 @@
 See lab activities calendar for meetings thereafter, which are every other week ending on 4 December (and try to hold 10:30-11:30 though we plan to meet at 11am for now). 
 
 * Justin asked in issue 30 about to show natural scarification in his images. 
+* Be sure we check in on issue 53 excitement.
 
 ## Thursday, 22 August 2024 (12pm PDT)
 
