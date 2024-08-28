@@ -4,14 +4,12 @@
 See lab activities calendar for meetings thereafter, which are every other week ending on 4 December (and try to hold 10:30-11:30 though we plan to meet at 11am for now). 
 
 ## Wednesday at 11am PDT on 28 August 
-
-
-
 * Justin asked in issue 30 about to show natural scarification in his images. And we should suggest species for the two examples.
-* Be sure we check in on issue 53 excitement.
 * Deirdre will hopefully close #6 (data entry loose ends soon)
-* Would someone take on issue #12 -- crops ?
-* Issues #39, #44 and #23 all relate to chill and storage -- which Ken is leading up. Can someone check in with him?
+* Dan closed #53 (yay!) and Lizzie will look at #36 and then Dan will work on getting germTempDuration
+* Dan will take on issue #12 -- crops! 
+* Fredi will soon work on plotting data USDA
+* Issues #39, #44 and #23 all relate to chill and storage -- which Ken is leading up. Deirdre will check on status of these issues. 
 * Otherwise, we have quite a few issues needing help by the field team (Christophe, Britany, Mao) ... 
 
 ## Thursday, 22 August 2024 (12pm PDT)
