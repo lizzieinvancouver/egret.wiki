@@ -4,12 +4,12 @@
 See lab activities calendar for meetings thereafter, which are every other week ending on 4 December (and try to hold 10:30-11:30 though we plan to meet at 11am for now). 
 
 * Hoping issues needing help by the field team (Christophe, Britany, Mao) are done by this meeting!
-
+* Dan thought he was done with USDA cleaning last week, but issue 36 highlighted some stuff left to do. 
 
 ## Wednesday at 11am PDT on 28 August 
 * Justin asked in issue 30 about to show natural scarification in his images. And we should suggest species for the two examples.
 * Deirdre will hopefully close #6 (data entry loose ends soon)
-* Dan closed #53 (yay!) and Lizzie will look at #36 and then Dan will work on getting germTempDuration
+* Dan closed #53 (yay!) and Lizzie will look at #36 (Update: she did, we need to do some final cleaning tasks for USDA and I made a new issue for phen and seed data) and then Dan will work on getting germTempDuration
 * Dan will take on issue #12 -- crops! 
 * Fredi will soon work on plotting data USDA
 * Issues #39, #44 and #23 all relate to chill and storage -- which Ken is leading up. Deirdre will check on status of these issues. 
