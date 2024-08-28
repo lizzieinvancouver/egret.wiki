@@ -3,8 +3,11 @@
 ## NEXT meeting is Wednesday at 11am PDT on 28 August 
 See lab activities calendar for meetings thereafter, which are every other week ending on 4 December (and try to hold 10:30-11:30 though we plan to meet at 11am for now). 
 
-* Justin asked in issue 30 about to show natural scarification in his images. 
+* Justin asked in issue 30 about to show natural scarification in his images. And we should suggest species for the two examples.
 * Be sure we check in on issue 53 excitement.
+* Deirdre will hopefully close #6 (data entry loose ends soon)
+* Would someone take on issue #12 -- crops ?
+* Issues #39, #44 and #23 all relate to chill and storage -- which Ken is leading up. Can someone check in with him?
 
 ## Thursday, 22 August 2024 (12pm PDT)
 
