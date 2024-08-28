@@ -1,6 +1,8 @@
 # EGRET check-ins!
 
 ## NEXT meeting is Wednesday at 11am PDT on 11 September 2024 
+_Lizzie is on vacation week of 9 September. Thanks to Deirdre for running 11 September meeting. _
+
 See lab activities calendar for meetings thereafter, which are every other week ending on 4 December (and try to hold 10:30-11:30 though we plan to meet at 11am for now). 
 
 * Hoping issues needing help by the field team (Christophe, Britany, Mao) are done by this meeting!
