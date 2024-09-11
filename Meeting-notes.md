@@ -1,14 +1,22 @@
 # EGRET check-ins!
 
-## NEXT meeting is Wednesday at 11am PDT on 11 September 2024 
-_Lizzie is on vacation week of 9 September. Thanks to Deirdre for running 11 September meeting._
+## Next meeting Wednesday 25 Sept @ 11 am
 
-See lab activities calendar for meetings thereafter, which are every other week ending on 4 December (and try to hold 10:30-11:30 though we plan to meet at 11am for now). 
+## Wednesday 11 September
+_Lizzie was on vacation and Fredi was sick._
+* Dan closed the USDA cleaning, #36 
+* Christophe made a figure quantifying how many studies have multiple provenances
+* Mao cleaned the cleanPhotoperiod issue and reviewed Selena's seed germination cleaning (which is now being tabled until the data is needed)
+* Deirdre closed issue #6 and plotted recently scraped data
 
-* Hoping issues needing help by the field team (Christophe, Britany, Mao) are done by this meeting!
-* Dan thought he was done with USDA cleaning last week, but issue 36 highlighted some stuff left to do. 
+ _Goals for our next meeting:_
+* Deirdre and Mao will fix issues with recently scraped data and the data quality issue Mao identified
+* Dan will double check that no crops snuck into the data
+* Dan will look at the issue with cleanGermDuration that is giving an error (see #27)
+* Mao will look at the two errors in the cleanChillDuration and cleanStorage that are giving errors (see #27)
+* Christophe will work with Mao on merging the cleanCoordinates code into the cleanAll.R and follow up with Lizzie about the plotting point (none of us remember what exactly we wanted to visualize here).
 
-## Wednesday at 11am PDT on 28 August 
+## Wednesday 28 August 
 * Justin asked in issue 30 about to show natural scarification in his images. And we should suggest species for the two examples.
 * Deirdre will hopefully close #6 (data entry loose ends soon)
 * Dan closed #53 (yay!) and Lizzie will look at #36 (Update: she did, we need to do some final cleaning tasks for USDA and I made a new issue for phen and seed data) and then Dan will work on getting germTempDuration
