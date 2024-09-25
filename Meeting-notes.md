@@ -1,6 +1,6 @@
 # EGRET check-ins!
 
-## Next meeting Wednesday 9 October @ 11 am
+## Next meeting Wednesday 9 October @ 11 am PDT
 _Reminder! Check out issue #66 and update the notes ... did you update it for yourself? USDA needs help._
 
 ## Wednesday 25 September 2024
