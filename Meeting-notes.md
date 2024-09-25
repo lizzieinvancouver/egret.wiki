@@ -1,6 +1,18 @@
 # EGRET check-ins!
 
-## Next meeting Wednesday 25 Sept @ 11 am
+## Next meeting Wednesday 9 October @ 11 am
+_Reminder! Check out issue #66 and update the notes ... did you update it for yourself? USDA needs help._
+
+## Wednesday 25 September 2024
+* Where is Fredi? 
+* Deirdre is working on cleaning Selena's new data, she ended up re-scraping a lot. She thinks it is almost done, but is double-checking. 
+* From Deirdre's work we talked about what to do when the complete data occurs across figures and tables (for example the experiment has results over populations in a figure and the table has the populations differently)... tables should always be scraped over figures, but what about other complexities? To be continued basically....
+* Mao scraped some more data and cleaned it up nicely! Ready for more tasks. Will work on WorldFlora next!
+* Dan is a little underwater.
+* Deirdre ran cleanall and it's good except for clean_coordinates.R! But Christophe says it's okay ... but maybe not. She will check again, and report back on issue either way.
+* Christophe finished cleancoordinates and is now tracking down all our work on warm strat. Basically Christophe has found multiple starts on this ... Fredi has some code that would be a started from USDA. Christophe will start on a cleaning treatment column ... and check out other treatment. Maybe Mao will want to help. 
+* Lizzie did nothing!
+* Deirdre will add new data and get it running; Mao will finish WorldFlora and help Christophe who will work on treatment; Dan will work on crops and I will work on cleantempduration and organizing myself. 
 
 ## Wednesday 11 September
 _Lizzie was on vacation and Fredi was sick._
