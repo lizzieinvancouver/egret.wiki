@@ -1,7 +1,14 @@
 # EGRET check-ins!
 
-## Next meeting Wednesday 9 October @ 11 am PDT
-_Reminder! Check out issue #66 and update the notes ... did you update it for yourself? USDA needs help._
+## Next meeting Wednesday 23 October @ 11 am PDT
+
+## Wednesday 9 October @ 11 am PDT
+* Did you update your cleaning decisions? See issue #66.
+* What is up with USDA?
+* I need help on issue 18 and [cleanGerminationTempDuration](https://github.com/lizzieinvancouver/egret/issues/18) and on issue 39 (check cleanStorage.R) 
+* Make sure we review: status of cleaning treatment column and entering missing data
+* Getting Mark Pan involved to help check papers and code perhaps?
+
 
 ## Wednesday 25 September 2024
 * Where is Fredi? 
