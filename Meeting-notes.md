@@ -8,7 +8,7 @@
 * I need help on issue 18 and [cleanGerminationTempDuration](https://github.com/lizzieinvancouver/egret/issues/18) and on issue 39 (check cleanStorage.R) 
 * Make sure we review: status of cleaning treatment column and entering missing data
 * Getting Mark Pan involved to help check papers and code perhaps?
-
+* Any issues to close? 
 
 ## Wednesday 25 September 2024
 * Where is Fredi? 
