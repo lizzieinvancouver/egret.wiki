@@ -1,14 +1,15 @@
 # EGRET check-ins!
 
 ## Next meeting Wednesday 23 October @ 11 am PDT
+* What is up with USDA?
 
 ## Wednesday 9 October @ 11 am PDT
-* Did you update your cleaning decisions? See issue #66.
-* What is up with USDA?
+* Did you update your cleaning decisions? See issue #66. Christophe did; Mao did. 
 * I need help on issue 18 and [cleanGerminationTempDuration](https://github.com/lizzieinvancouver/egret/issues/18) and on issue 39 (check cleanStorage.R) 
 * Make sure we review: status of cleaning treatment column and entering missing data
 * Getting Mark Pan involved to help check papers and code perhaps?
-* Any issues to close? 
+* Any issues to close? We closed one! And flagged a couple more. 
+* Fredi is stepping down from EGRET; we should check in with Dan to make sure there is not enough or tasks we need from him before he fully signs off. 
 
 ## Wednesday 25 September 2024
 * Where is Fredi? 
