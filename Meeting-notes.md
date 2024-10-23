@@ -4,13 +4,18 @@
 ## Next meeting Wednesday 6 November @ 11 am PDT
 
 ## Wednesday 23 October @ 11 am PDT
-* What is up with USDA?
+* What is up with USDA? Dan will check on this and check on any info and help from Fredi and then flag it for someone else to take on to double-check code. Dan check #66.
+* Dan checked the crops! Issue closed.
+* Deirdre moved some stuff around, and has started on cleaning storage.
+* Mao finished cleanspecies so Lizzie needs to check again. She started cleanchemical and has some questions for Justin Ngo. 
+* Christophe is paused on treatment while cleaning cleancoordinates 
+* If you see an issue you think could be closed @lizzieinvancouver about this on the issue.
 
 ## Wednesday 9 October @ 11 am PDT
 * Did you update your cleaning decisions? See issue #66. Christophe did; Mao did. 
 * I need help on issue 18 and [cleanGerminationTempDuration](https://github.com/lizzieinvancouver/egret/issues/18) and on issue 39 (check cleanStorage.R) 
 * Make sure we review: status of cleaning treatment column and entering missing data
-* Getting Mark Pan involved to help check papers and code perhaps?
+* Getting Mark Pan involved to help check papers and code perhaps? (Update: no.)
 * Any issues to close? We closed one! And flagged a couple more. 
 * Fredi is stepping down from EGRET; we should check in with Dan to make sure there is not enough or tasks we need from him before he fully signs off. 
 
