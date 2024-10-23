@@ -1,6 +1,9 @@
 # EGRET check-ins!
 
-## Next meeting Wednesday 23 October @ 11 am PDT
+
+## Next meeting Wednesday 6 November @ 11 am PDT
+
+## Wednesday 23 October @ 11 am PDT
 * What is up with USDA?
 
 ## Wednesday 9 October @ 11 am PDT
