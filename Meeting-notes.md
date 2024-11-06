@@ -1,7 +1,19 @@
 # EGRET check-ins!
 
+## Next meeting Wednesday 20 November @ 11 am PDT
 
-## Next meeting Wednesday 6 November @ 11 am PDT
+## Wednesday 6 November @ 11 am PDT 
+* we continue to make great progress on cleaning tasks!
+* Mao checked code for cleaning chemicals and photoperiod and is now ready for someone else to double check the code
+* Christophe continued to reorganize the clean coordinates code
+* Dan double checked the USDA cleaning and received cleaning code from Fredi that is now incorporated into Justin's code. _All cleaning files are in the ScrapeUSDA folder and this code creates a new data file in the input folder._
+* Deirdre cleaned the main storage cleaning code but found some potential issues with the code that converts cold and wet storage into chilling and continues to work through this.
+
+Goals for our next meeting:
+* Someone should double check the USDA file cleaning: cleanAllUSDA and the two files that get sourced
+* Dan will update #66 and check the photoperiod code
+* Deirdre will meet with Ken and discuss his storage cleaning
+* Christophe will keep working on cleaning coordinates and eventually treatments (including checking #62 since the scarification code also has treatment cleaning).
 
 ## Wednesday 23 October @ 11 am PDT
 * What is up with USDA? Dan will check on this and check on any info and help from Fredi and then flag it for someone else to take on to double-check code. Dan check #66.
