@@ -1,6 +1,17 @@
 # EGRET check-ins!
 
 ## Next meeting Wednesday 20 November @ 11 am PDT
+* Are we happy with our initial cold strat threshold -20 to 10; maybe want to change this to 0-10?
+* Dan ran through the USDA cleaning cleaning code and found something odd---for chilling we previously wrote code that separated ranges to min, max, mean etc---but some manually cleaned code reincorporated some of the initial code---adds redundant chilling columns. 
+* Dan also checked the photoperiod cleaning code---small issue on line 33 that needs to be addressed.
+* Christophe is almost done cleaning the coordinate code, particularly the comments. 
+* Mao checked Britany's scarification cleaning---looks good.
+
+Goals for next meeting:
+* Mao will check the USDA cleaning code
+* Christophe will finish the cleanCoordinates code and restart cleaning the treatment columns
+* Deirdre will double check Mao's chemical code and check Ken's new storage chilling code
+* Dan will check clean response variable 
 
 ## Wednesday 6 November @ 11 am PDT 
 * we continue to make great progress on cleaning tasks!
