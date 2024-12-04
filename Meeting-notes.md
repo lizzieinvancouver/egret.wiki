@@ -1,5 +1,12 @@
 # EGRET check-ins!
 
+## Retreat 10-14 February!
+* BRC rooms: Darwin (303) booked 8-5pm on 18 Feb; Sinclair (225) booked 8-2pm
+* Sooke cabin booked for 11-14 February
+
+## Next meeting 18 December @ 11 PDT (tentative)
+
+
 ## Next meeting 4 December @ 11 PDT
 
 * Dan worked on cleanResponseVar.R -- but some numbers were off, Deirdre will check after Dan sets up new issue
