@@ -5,7 +5,7 @@
 * Sooke cabin booked for 11-14 February
 
 ## Next meeting 18 December @ 11 PDT (tentative)
-* Mao will be away; Christophe will be in Montreal; Lizzie will be in NYC
+* Mao will be away but others may be able to Zoom-meet
 
 ## Next meeting 4 December @ 11 PDT
 
