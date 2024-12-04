@@ -2,6 +2,13 @@
 
 ## Next meeting 4 December @ 11 PDT
 
+* Dan worked on cleanResponseVar.R -- but some numbers were off, Deirdre will check after Dan sets up new issue
+* Review of chilling columns overload: Dan will plot the columns or such and try to kill off some of them since we think they may be the same. 
+* Deirdre is working on reviewing cleanStorage.R and is close to having numeric values! She also found some small errors in cleanChemical.R 
+* Mao checked cleaning code for USDA and is checking that it will merge and will update for the new species name cleaning package. She also suggested to make it a pipeline (aka source cleaning file).
+* Christophe is still 'very very close' on cleanCoordindates.R
+* Lizzie flagged a bunch of issues we might be able to close after the meeting
+
 ## Wednesday 20 November @ 11 am PDT
 * Deirdre has been working with Ken to update the calculation of chilling from the storage/chilling together. We briefly discussed whether we happy with our initial decision to define the cold strat threshold as -20 to 10 degree Celsius---maybe we want to change this to 0-10 degree Celsius?
 * Dan ran through the USDA cleaning cleaning code and found something odd. For chilling we previously wrote code that separated ranges to min, max, mean etc---but we also have code that manually cleaned these column values creating redundant chilling columns. For now the code is left as is, but something to keep in mind and to be noted.
