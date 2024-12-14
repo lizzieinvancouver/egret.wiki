@@ -6,6 +6,7 @@
 
 ## Next meeting 18 December @ 11 PDT (tentative)
 * Mao will be away but others may be able to Zoom-meet
+* Discuss the removal of data from momonoki79 Table 20 and 21 since it is a crop (see issue #65).
 
 ## Next meeting 4 December @ 11 PDT
 
