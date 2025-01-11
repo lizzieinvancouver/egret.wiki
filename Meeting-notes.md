@@ -1,15 +1,20 @@
 # EGRET check-ins!
 
-## Retreat 10-14 February!
-* BRC rooms: Darwin (303) booked 8-5pm on 18 Feb; Sinclair (225) booked 8-2pm
-* Sooke cabin booked for 11-14 February
+## Retreat 10-15 February!
+* BRC rooms: Darwin (303) booked 8-5pm on 10 Feb; Sinclair (225) booked 8-13:00pm and Darwin (303) booked 12:30-5pm on 11 Feb; booked 9-12:30pm Ralf Yorque (224) and 12:30-3pm Darwin (303)
+* Sooke cabin booked for 12-15 February
 
-## Next meeting 18 December @ 11 PDT (tentative)
-* Mao will be away but others may be able to Zoom-meet
-* Discuss the removal of data from momonoki79 Table 20 and 21 since it is a crop (see issue #65).
+## Next meeting 15 January @ 10:30 PDT 
+* Discuss the removal of data from momonoki79 Table 20 and 21 since it is a crop (see issue #65)
 
-## Next meeting 4 December @ 11 PDT
+## More meetings:
+* 29 January @ 10:30 PDT 
+* 26 February @ 10:30 PDT 
+* 12 March @ 10:30 PDT 
+* 26 March @ 10:30 PDT 
+* April 9 @ 10:30 PDT 
 
+## Meeting 4 December @ 11 PDT
 * Dan worked on cleanResponseVar.R -- but some numbers were off, Deirdre will check after Dan sets up new issue
 * Review of chilling columns overload: Dan will plot the columns or such and try to kill off some of them since we think they may be the same. 
 * Deirdre is working on reviewing cleanStorage.R and is close to having numeric values! She also found some small errors in cleanChemical.R 
