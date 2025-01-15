@@ -5,7 +5,14 @@
 * Sooke cabin booked for 12-15 February
 
 ## Next meeting 15 January @ 10:30 PDT 
-* Discuss the removal of data from momonoki79 Table 20 and 21 since it is a crop (see issue #65)
+
+* Deirdre is cleaning storage (almost done!) and will move the source code that extracts (and makes decisions about) `chilling' to the analyse folders
+* Lots of little tiny issues still cropping up! Keep an eye out for this
+* CRD is done cleaning clean coordinates 
+* We decided that we will exclude cultivars of species as sort of 'crops'
+* Mao cleaned USDA for species and is working on pipeline code for Justin's code ... she needs to meet with Justin to make sure
+* Discuss the removal of data from momonoki79 Table 20 and 21 since it is a crop (see issue #65) -- we're getting rid of it
+* We discussed how Victor should work on issue 32
 
 ## More meetings:
 * 29 January @ 10:30 PDT 
