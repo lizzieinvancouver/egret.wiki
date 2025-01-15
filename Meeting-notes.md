@@ -4,7 +4,10 @@
 * BRC rooms: Darwin (303) booked 8-5pm on 10 Feb; Sinclair (225) booked 8-13:00pm and Darwin (303) booked 12:30-5pm on 11 Feb; booked 9-12:30pm Ralf Yorque (224) and 12:30-3pm Darwin (303)
 * Sooke cabin booked for 12-15 February
 
-## Next meeting 15 January @ 10:30 PDT 
+## Next meeting is at 29 January @ 10:30 PDT 
+In Lizzie's office unless otherwise mentioned. 
+
+## 15 January @ 10:30 PDT 
 
 * Deirdre is cleaning storage (almost done!) and will move the source code that extracts (and makes decisions about) `chilling' to the analyse folders
 * Lots of little tiny issues still cropping up! Keep an eye out for this
