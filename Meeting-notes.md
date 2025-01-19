@@ -1,8 +1,7 @@
 # EGRET check-ins!
 
 ## Retreat 10-15 February!
-* BRC rooms: Darwin (303) booked 8-5pm on 10 Feb; Sinclair (225) booked 8-13:00pm and Darwin (303) booked 12:30-5pm on 11 Feb; booked 9-12:30pm Ralf Yorque (224) and 12:30-3pm Darwin (303)
-* Sooke cabin booked for 12-15 February
+[Planning and info on retreat here](https://github.com/lizzieinvancouver/egret/wiki/Retreats!)
 
 ## Next meeting is at 29 January @ 10:30 PDT 
 In Lizzie's office unless otherwise mentioned. 
