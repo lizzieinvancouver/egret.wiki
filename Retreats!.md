@@ -4,14 +4,23 @@
 
 ## Rough schedule (can adjust!)
 * Monday: 9am with Zoom, review goals and progress. What is left that is holding us back from working on analyses?
+* Tuesday: TBD (Mao and Deirdre away 11-1pm) 
 * Wednesday: 9am -- overview of progress to date (with Zoom), depart at 11am at for the ferry
 
 ## Task notes ....
+Overview:
+* Please remember to add new issues as things come up! Otherwise, Lizzie tried to organize labels some to help organize work while I am away Monday-Tuesday next week:
+* Finish all the cleaning we're working on (some like 'clean 
+* Look at label 'get done now' and get them done!
+* Next, check out 'betweencleaningmodels' and ...
+* Then review the model goals and aims as a team and move onto modeling issues with the aims in mind
+
+By person:
 * Dan: Issues 5
 * Mao: Issues 31, 34, 54
-* Victor: Issue 32 (which treatments and combos)
+* Victor: Issue 32 (which treatments and combos) and 73
 * Deirdre: many issues, incl. 46 
-* Lizzie: 64
+* Lizzie: 64 and overseeimg issues
 * Christophe: 21, 47, 48 
 * As we're revisiting models ... revisit models and aims first! Then check out issues 33, 28, 35
 
