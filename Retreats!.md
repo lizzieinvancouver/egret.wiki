@@ -11,8 +11,7 @@
 * Saturday: pack up and catch ferry
 
 ## Task notes ....
-Overview:
-* Please remember to add new issues as things come up! Otherwise, Lizzie tried to organize labels some to help organize work while I am away Monday-Tuesday next week:
+Overview: _Please remember to add new issues (and labels) as things come up!_ Otherwise, Lizzie tried to organize labels some to help organize work while I am away Monday-Tuesday next week:
 * Finish all the cleaning we're working on (some like 'clean 
 * Look at label 'get done now' and get them done!
 * Next, check out 'betweencleaningmodels' and ...
