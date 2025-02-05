@@ -13,7 +13,7 @@ Overview:
 * Finish all the cleaning we're working on (some like 'clean 
 * Look at label 'get done now' and get them done!
 * Next, check out 'betweencleaningmodels' and ...
-* Then review the model goals and aims as a team and move onto modeling issues with the aims in mind
+* Then review the model goals and aims -- [see our questions here](https://github.com/lizzieinvancouver/egret/wiki/Questions) --as a team and move onto modeling issues with the aims in mind
 
 By person:
 * Dan: Issues 5
