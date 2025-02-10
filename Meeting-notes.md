@@ -30,6 +30,7 @@ Deirdre:
 
 Things to discuss:
 * Dormancy class data: single species have multiple classes listed
+* Papers with figures that only visualize a subset of parameters none with all the factors in a single figure.
 
 ## Next meeting is at 29 January @ 10:30 PDT 
 In Lizzie's office unless otherwise mentioned. 
