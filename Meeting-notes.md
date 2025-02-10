@@ -26,7 +26,7 @@ Victor:
 
 Deirdre:
 * Worked on cleanGermTemp
-To-do: finish cleanGermTemp and review the git issues, will double check the cleanUSDA code
+* To-do: finish cleanGermTemp and review the git issues, will double check the cleanUSDA code. 
 
 Things to discuss:
 * Dormancy class data: single species have multiple classes listed
