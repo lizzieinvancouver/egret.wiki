@@ -21,7 +21,7 @@ Overview: _Please remember to add new issues (and labels) as things come up!_ Ot
 By person:
 * Dan: Issues 5
 * Mao: Issues 31, 34, 54
-* Victor: Issue 32 (which treatments and combos) and 73
+* Victor: Issues 32, 43 (which treatments and combos) and 73
 * Deirdre: many issues, incl. 46 
 * Lizzie: 64 and overseeimg issues
 * Christophe: 21, 47, 48 
