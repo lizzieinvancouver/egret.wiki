@@ -3,6 +3,30 @@
 ## Retreat 10-15 February!
 [Planning and info on retreat here](https://github.com/lizzieinvancouver/egret/wiki/Retreats!)
 
+## February 10 updates: 
+Dan: 
+* Will update methods on crop selection criteria.
+* USDA status: still some duplicated columns that still need to be removed, now has a cleaning pipeline
+* Discuss USDA pretreatment columns
+To-do: Mao and Dan work on the USDA pre-treatment and deciding what new columns needed and old columns to remove
+
+Christophe:
+* Clean coordinates has a numeric issue
+* Map is updated---but colors need updating again
+To-do: Work with Victor to fix the clean coordinates & figure what is happening with cleanChillTempDuration & if time update map colors
+
+Mao:
+* Suggested updating OSPREE species names---which is a great idea
+To-do: update OSPREE species name based on World Flora and work with Dan on USDA and triple check the cleanRespVar code
+
+Victor:
+* Has been working on binomial and beta distribution and getting them to work wit germination rate and seed number
+* But need to think about what parameters needed treatment combinations---where to include predictors
+
+Deirdre:
+* Worked on cleanGermTemp
+To-do: finish cleanGermTemp and review the git issues, will double check the cleanUSDA code
+
 ## Next meeting is at 29 January @ 10:30 PDT 
 In Lizzie's office unless otherwise mentioned. 
 
