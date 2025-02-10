@@ -27,6 +27,9 @@ Deirdre:
 * Worked on cleanGermTemp
 To-do: finish cleanGermTemp and review the git issues, will double check the cleanUSDA code
 
+Things to discuss:
+* Dormancy class data: single species have multiple classes listed
+
 ## Next meeting is at 29 January @ 10:30 PDT 
 In Lizzie's office unless otherwise mentioned. 
 
