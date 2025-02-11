@@ -3,6 +3,12 @@
 ## Retreat 10-15 February!
 [Planning and info on retreat here](https://github.com/lizzieinvancouver/egret/wiki/Retreats!)
 
+## February 11 updates: 
+Goals for today:
+* Victor is building a decision tree to help us figure out how to narrow down the combinations of treatments
+* Christophe is working on updating the colors of the map he made to be the average percent germination per species per study
+* Deirdre is working on checking the USDA data
+
 ## February 10 updates: 
 Dan: 
 * Will update methods on crop selection criteria.
