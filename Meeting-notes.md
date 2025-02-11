@@ -32,6 +32,13 @@ Things to discuss:
 * Dormancy class data: single species have multiple classes listed
 * Papers with figures that only visualize a subset of parameters none with all the factors in a single figure.
 
+End of day progress:
+* The variability in treatments is making it challenging for Victor to identify key parameters, really need a clean treatment column
+* What controls are we keeping in a single study? 
+* Still working on cleanChillTempDuration, but still several papers that need to be looked at in more detail. 
+* The USDA code is cleaned and ready to be double checked, species names are cleaned for the OSPREE data and cleaning the species names in the dormancy class dataset is underway.
+* We closed a bunch of issues!!! 
+
 ## Next meeting is at 29 January @ 10:30 PDT 
 In Lizzie's office unless otherwise mentioned. 
 
