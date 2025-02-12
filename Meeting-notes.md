@@ -3,6 +3,27 @@
 ## Retreat 10-15 February!
 [Planning and info on retreat here](https://github.com/lizzieinvancouver/egret/wiki/Retreats!)
 
+## February 12 morning update:
+* We are still deep in cleaning land!
+* To do today: Check in on cleaning (treatment, ChillTempDuration etc.) 
+* Victor walked through his designRules.pdf and we discussed (see below), it's amazing, keep working on it. 
+* What code has been double checked and Fagus issue
+* Victor is going to guess for feces ... and then we can close it.
+* Check back in tomorrow at 9am-ish! We'll try to whatsapp Dan if we meet again on storage but maybe not if late.
+* Mao is still cleaning species names! She is cleaning OSPREE, Baskin and will make notes on our decisions cleaning USDA
+* Christophe is working on cleanChillTempDuration
+* Deirdre is busy working on weird data (fun!), double-checking USDA code
+* Dan closed the crops issue after writing notes up!
+
+More on the decision rules (see also issue #43):
+* Our aim is to get the most 'natural' conditions that seeds would experience outside (so, for scarification we pick what got scarified) and to get the maximum number of chill and forcing treatments ... and this also means we pick by max germination when we don't know what else to do. 
+* We talked about storage: in the fridge means 'dry storage' we decided (unless they are more specific), we may want to split dry storage into long-term and short-term (we could then pick on highest germination within) ... we need to know what % of studies have long-term storage and short-term studies... what's wet, cold, dry % etc.
+* What about ones with lots of storage options where one is not clearly short or long, do we pick one with max chill/force treatments.
+* Only things merging into chill are cold/wet and we should always merge that in (we could check that nothing is supercold and wet)
+* To remove: NaCl, herbicide and fungicide ... more to check will go in issue
+* How to deal with duplicated data: Would there be a problem with 'control' (which might always be zero)?
+
+
 ## February 11 updates: 
 Goals for today:
 * Victor is building a decision tree to help us figure out how to narrow down the combinations of treatments
