@@ -27,5 +27,9 @@ By person:
 * Christophe: 21, 47, 48 
 * As we're revisiting models ... revisit models and aims first! Then check out issues 33, 28, 35
 
-## Remember
-* We need to pack the projector, flipchart and markers, maybe the portable whiteboard? Definitely great to have the lab camera or similar to take some group lab photos!
+# Packing lists
+* From the lab: We need to pack the projector, flipchart and markers, maybe the portable whiteboard? Definitely great to have the lab camera or similar to take some group lab photos! Also, good to include a couple lab headlamps and extra headlamp batteries and spare lab laptop if we have one (for using to project calls etc.)
+
+Incomplete list for yourself:
+* Slippers (winter)
+* Swimsuit (summer)
