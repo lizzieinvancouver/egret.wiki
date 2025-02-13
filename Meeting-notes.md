@@ -6,18 +6,26 @@
 ## February 13 morning update:
 * cleaningCoordinates is done! Added to cleaning issue and closed it.
 * Lizzie needs a new task: issue on making a model that randomly assigns species with multiple dormancy classes to one and running the model and using the combined posteriors. Or we could just combine the classes and create a new "mixed dormancy class".
-* cleanChillTemp duration has a few tricky paper ma18, matana16. 
+* cleanChillTemp duration has a few tricky paper ma18, matana16. Christophe will meet with Deirdre and Lizzie later today to discuss. 
 * Baskin species name cleaning is still ongoing.
 * Issue 71: everything has been double checked except cleanTreatments which is ongoing
 * Fagus update: it does not seem particularly unique or interesting, all discuss chilling requirements, nothing about light
-* Started looking into 'NA' values for the response name or value,
-* It looks like our three main predictor variables will still be chilling, forcing, and light---looks unlikely we will be able to fit interaction terms
+* Deirdre started looking into 'NA' values for the response name or value, things seem okay with some changes, some boring stuff to keep doing.
+
+### USDA data discussion
 * USDA data: because each genus chapter is a different author with different treatments, the phylogenetic effect would be a reflection of this more so than phylogenetic structure. 
 * USDA data: because chilling is just duration we could also just use chill duration from the egret data, potentially using it in its own analysis/paper. Data is also limited because there is usually only one level of cue for each species---the model will still fit this with partially pooling across species. We will vaguely ignore this problem for the time being---but be upfront in the paper. 
+
+### Seed dormancy class question
+* Do we need to ask this question? It's not as clearly a basic science question as our others (maybe not finding out new biology). Is it just that we want to take down the paradigm? Or do we need to so we don't always to include dormancy class in our paper? 
 * Analysis for Q2 (seed dormancy class and cues): a challenge is that some species have multiple dormancy classes---would need a different subset of the data than for Q1 for e.g. keeping the scarification data for the seeds with physical dormancy---does the USDA grey literature do a better job of getting info on dormancy classes.
 * Dan's concern is that the dormancy classes are inferred---creating a circular logic---but we might have the best available data to test if you actually see a difference
 * Could also look at within vs between dormancy class variation, this is more of a phenology question: do we see response and the magnitude of response to the environment clustering by treatment? The variation being the response to a treatment---requires multiple levels for each treatment---challenges the Baskin framework
-* We should look into how many studies have just genus level data---we should exclude this
+
+### Duplicated data discussion
+Victor was worried about controls that are duplicated. We discussed and we think it is mostly okay; sure, we may have cases where we think the authors used the same control data for multiple experiments, but that is not really possible for us to know (so we have to trust the authors here) and there may be cases where there are truly multiple controls with the same value that we delete (though I doubt this latter one). 
+Deirdre was concerned about studies where the data is spread across figures/tables, but this a known problem that the duplicated data code should fix (the only other option would be asking folks to only scrape the bare minimum when pulling from the paper but this seems FAR more prone to errors that scraping everything relevant and letting the data suggest when data were duplicated across figures/tables).
+* We should look into how many studies have just genus level data---we should exclude this (Deirdre said one paper had one figure with data grouped by genus, then (same experiment) broken down by species in another figure.
 * Duplicated data is unavoidable in scraping data from papers that visualize data in different ways across figures
 
 To do:
