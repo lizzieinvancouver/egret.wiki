@@ -28,8 +28,19 @@ By person:
 * As we're revisiting models ... revisit models and aims first! Then check out issues 33, 28, 35
 
 # Packing lists
-* From the lab: We need to pack the projector, flipchart and markers, maybe the portable whiteboard? Definitely great to have the lab camera or similar to take some group lab photos! Also, good to include a couple lab headlamps and extra headlamp batteries and spare lab laptop if we have one (for using to project calls etc.)
+From the lab: 
+* Projector (with all cables!) 
+* Flipchart and markers
+* Maybe the portable whiteboard? 
+* lab camera or similar to take some group lab photos! 
+* powerstrip for plugging in computers
+* good to include a couple lab headlamps and extra headlamp batteries 
+* a spare lab laptop if we have one (for using to project calls etc.)
 
-Incomplete list for yourself:
+Incomplete list for yourself to pack:
 * Slippers (winter)
 * Swimsuit (summer)
+* Warm clothes
+* Good walking shoes
+* Earplugs/eye mask (for sleeping)
+* Headlamp
