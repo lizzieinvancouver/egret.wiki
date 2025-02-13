@@ -1,6 +1,6 @@
 # EGRET check-ins!
 
-## Retreat 10-15 February 20225!
+## Retreat 10-15 February 2025!
 [Planning and info on retreat here](https://github.com/lizzieinvancouver/egret/wiki/Retreats!)
 
 ## 13 February 2025 morning update:
