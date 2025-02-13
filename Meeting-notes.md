@@ -1,9 +1,9 @@
 # EGRET check-ins!
 
-## Retreat 10-15 February!
+## Retreat 10-15 February 20225!
 [Planning and info on retreat here](https://github.com/lizzieinvancouver/egret/wiki/Retreats!)
 
-## February 13 morning update:
+## 13 February 2025 morning update:
 * cleaningCoordinates is done! Added to cleaning issue and closed it.
 * Lizzie needs a new task: issue on making a model that randomly assigns species with multiple dormancy classes to one and running the model and using the combined posteriors. Or we could just combine the classes and create a new "mixed dormancy class".
 * cleanChillTemp duration has a few tricky paper ma18, matana16. Christophe will meet with Deirdre and Lizzie later today to discuss. 
@@ -37,7 +37,7 @@ To do:
 * Lizzie: summarize progress and take notes on dormancy classes
 * Open task: revisiting the dormancy class issue---what data would you have in egret vs USDA
 
-## February 12 morning update:
+## 12 February 2025 morning update:
 * We are still deep in cleaning land!
 * To do today: Check in on cleaning (treatment, ChillTempDuration etc.) 
 * Victor walked through his designRules.pdf and we discussed (see below), it's amazing, keep working on it. 
@@ -58,13 +58,13 @@ More on the decision rules (see also issue #43):
 * How to deal with duplicated data: Would there be a problem with 'control' (which might always be zero)?
 
 
-## February 11 updates: 
+## 11 February 2025 updates: 
 Goals for today:
 * Victor is building a decision tree to help us figure out how to narrow down the combinations of treatments
 * Christophe is working on updating the colors of the map he made to be the average percent germination per species per study
 * Deirdre is working on checking the USDA data
 
-## February 10 updates: 
+## 10 February 2025 updates: 
 Dan: 
 * Will update methods on crop selection criteria.
 * USDA status: still some duplicated columns that still need to be removed, now has a cleaning pipeline
