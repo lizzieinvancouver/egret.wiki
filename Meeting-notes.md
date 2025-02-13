@@ -3,6 +3,32 @@
 ## Retreat 10-15 February!
 [Planning and info on retreat here](https://github.com/lizzieinvancouver/egret/wiki/Retreats!)
 
+## February 13 morning update:
+* cleaningCoordinates is done! Added to cleaning issue and closed it.
+* Lizzie needs a new task: issue on making a model that randomly assigns species with multiple dormancy classes to one and running the model and using the combined posteriors. Or we could just combine the classes and create a new "mixed dormancy class".
+* cleanChillTemp duration has a few tricky paper ma18, matana16. 
+* Baskin species name cleaning is still ongoing.
+* Issue 71: everything has been double checked except cleanTreatments which is ongoing
+* Fagus update: it does not seem particularly unique or interesting, all discuss chilling requirements, nothing about light
+* Started looking into 'NA' values for the response name or value,
+* It looks like our three main predictor variables will still be chilling, forcing, and light---looks unlikely we will be able to fit interaction terms
+* USDA data: because each genus chapter is a different author with different treatments, the phylogenetic effect would be a reflection of this more so than phylogenetic structure. 
+* USDA data: because chilling is just duration we could also just use chill duration from the egret data, potentially using it in its own analysis/paper. Data is also limited because there is usually only one level of cue for each species---the model will still fit this with partially pooling across species. We will vaguely ignore this problem for the time being---but be upfront in the paper. 
+* Analysis for Q2 (seed dormancy class and cues): a challenge is that some species have multiple dormancy classes---would need a different subset of the data than for Q1 for e.g. keeping the scarification data for the seeds with physical dormancy---does the USDA grey literature do a better job of getting info on dormancy classes.
+* Dan's concern is that the dormancy classes are inferred---creating a circular logic---but we might have the best available data to test if you actually see a difference
+* Could also look at within vs between dormancy class variation, this is more of a phenology question: do we see response and the magnitude of response to the environment clustering by treatment? The variation being the response to a treatment---requires multiple levels for each treatment---challenges the Baskin framework
+* We should look into how many studies have just genus level data---we should exclude this
+* Duplicated data is unavoidable in scraping data from papers that visualize data in different ways across figures
+
+To do:
+* Deirdre: double check the USDA cleaning code, look into missing values in response
+* Christophe: cleanChillTempDuration   
+* Mao: cleaning species names and looking at dormancy class
+* Victor: looking a decision rules and storage types
+* Dan: plot and model the USDA data with chill duration and USDA separately 
+* Lizzie: summarize progress and take notes on dormancy classes
+* Open task: revisiting the dormancy class issue---what data would you have in egret vs USDA
+
 ## February 12 morning update:
 * We are still deep in cleaning land!
 * To do today: Check in on cleaning (treatment, ChillTempDuration etc.) 
