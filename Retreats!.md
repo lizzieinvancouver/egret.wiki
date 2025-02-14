@@ -13,8 +13,8 @@ _Remember to take basic notes on wiki_
 * Monday: 9am with Zoom, review goals and progress. What is left that is holding us back from working on analyses? Wrap up by 5pm expected.
 * Tuesday: TBD (Mao and Deirdre away 11-1pm)  But likely starting around 9am and likely wrap up by 5pm.
 * Wednesday: 9am -- overview of progress to date (with Zoom), depart at 11am at for the ferry
-* Thursday: TBD
-* Friday: TBD
+* Thursday: 9am -- check in
+* Friday: 9am -- check in and Stan code review
 * Saturday: pack up and catch ferry
 
 ## Task notes ....
