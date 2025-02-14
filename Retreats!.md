@@ -1,7 +1,7 @@
 # When is the next retreat?
 * CSEE is 6-9 July 
 * Lizzie and Victor are booked through later June
-* Deirdre has some tides to schedule (seriously): 10-11 July, 5-9 August and maybe end of August (for workshop)
+* Deirdre has some tides to schedule (seriously): 10-11 July, 5-9 August and 28 August - 2 September (for workshop)
 * Dan? 
 
 # Retreat 10-15 February 2025
