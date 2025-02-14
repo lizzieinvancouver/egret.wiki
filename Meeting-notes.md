@@ -3,6 +3,14 @@
 ## Retreat 10-15 February 2025!
 [Planning and info on retreat here](https://github.com/lizzieinvancouver/egret/wiki/Retreats!)
 
+## 14 Feb 2025 morning update:
+* How should we include photoperiod in our decision tree? Right now it is light/dark
+* Include time in the model: seems like there is a circular artifact if we include forcing as GGD then time is inherently included, but maybe we just want to include time as germination duration.
+* Time course data: could analyze with a more complex model, like a dose response curve. If we do not have a lot of this type of data, we could just extract the max value
+* Dan z-scored forcing and averaged the percent germination in the USDA data. Very few species included and some are unexpectedly being excluded.
+* USDA data: focus on the average values, massive assumption that min in one range (percent germ) lines up with min of the ranges in the treatment---will treat these are independent and increase the size of our dataset. 
+* 
+
 ## 13 February 2025 morning update:
 * cleaningCoordinates is done! Added to cleaning issue and closed it.
 * Lizzie needs a new task: issue on making a model that randomly assigns species with multiple dormancy classes to one and running the model and using the combined posteriors. Or we could just combine the classes and create a new "mixed dormancy class".
