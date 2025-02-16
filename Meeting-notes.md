@@ -3,6 +3,17 @@
 ## Retreat 10-15 February 2025!
 [Planning and info on retreat here](https://github.com/lizzieinvancouver/egret/wiki/Retreats!)
 
+## 15 February 2025: Final day ferry update ...
+
+At the next EGRET meeting:
+* Christophe will finish the phylogeny work and finish cleaning chilltempduration
+* Christophe and Deirdre will finalize cleanChillTempDuration
+* Mao will try to fix the USDA data 
+* Deirdre will build a model for the USDA data (using min/max treatments) to compare to OSPREE (and punt discussion on merging in EGRET next)
+* Lizzie will review issues and help on something if time allows
+* Victor will run some models and report results.  
+
+
 ## 14 Feb 2025 stuff that happened in the afternoon:
 * We decided we should try to get the USDA data cleaned more after finding a bunch of tables missing (see issue #36). We think we should just try to fix the scripts we have since most (but not all we think) have been automatically scraped and for some reason the R scripts do not re-label them. 
 * We decided the model we will try for seedCues is: percent germ = intercept + germDuration + chilltemp + incubationTemp + germDuration*chilltemp + germDuration*incubationTemp
