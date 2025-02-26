@@ -8,7 +8,7 @@
 
 ## 26 February 2025
 * Christophe will finish the phylogeny work (and finish cleaning chilltempduration? Forgot to discuss); he's working on it and figuring out if WorldFlora R package will give synonyms
-* Deirdre has been busy with her paid job! Next she will hopefully close some issues, chat with Justin about chilltempduration issue (thermoperiodicity) and do some USDA work and maybe make some phylogeny plots 46
+* Deirdre has been busy with her paid job! Next she will hopefully close some issues, chat with Justin about chilltempduration issue (thermoperiodicity) and do some USDA work and maybe make some phylogeny plots 46 ... please check #18, #23, #25
 * Victor has some cool plots: chilling seems to matter more than incubation temperature but it is early days. 
 * Discussed thinking on analyses: do we need PWR? We should think of biases in the data and how to find out if they exist (see one note today in issue #46)
 * Mao is working on the critical task of USDA re-scraping; she is 500 pages through and we will have to do some manual scraping but we will get more data.
