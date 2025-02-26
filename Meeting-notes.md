@@ -1,5 +1,19 @@
 # EGRET check-ins!
 
+## Next check-in: 12 March 2025
+* Check in on ideas for analyses and make sure we clean the data for these possibilities if we think we can/should do them!
+* I have a note that Christophe finish cleaning chilltempduration, check in on this (and names cleaning for phylogeny)
+* Check in on stuff people said they would do
+
+
+## 26 February 2025
+* Christophe will finish the phylogeny work (and finish cleaning chilltempduration? Forgot to discuss); he's working on it and figuring out if WorldFlora R package will give synonyms
+* Deirdre has been busy with her paid job! Next she will hopefully close some issues, chat with Justin about chilltempduration issue (thermoperiodicity) and do some USDA work and maybe make some phylogeny plots 46
+* Victor has some cool plots: chilling seems to matter more than incubation temperature but it is early days. 
+* Discussed thinking on analyses: do we need PWR? We should think of biases in the data and how to find out if they exist (see one note today in issue #46)
+* Mao is working on the critical task of USDA re-scraping; she is 500 pages through and we will have to do some manual scraping but we will get more data.
+* Deirdre is upbeat about USDA! Dan is ... not the same as Deirdre. 
+
 ## Retreat 10-15 February 2025!
 [Planning and info on retreat here](https://github.com/lizzieinvancouver/egret/wiki/Retreats!)
 
