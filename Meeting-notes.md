@@ -18,6 +18,7 @@ Misc ideas on questions/analyses ...
 Deirdre is excited about things we maybe we cannot do with data ...
 * Local adaptation in seed germination (multiple provenances within a study?)
 * Traits: dispersal traits, seed mass or size (or coating), presence of seed bank, masting!
+
 Lizzie
 - What treatment caused the largest response (including all treatments? Or all non-chemical treatments?) across phylogeny and/or seed classes and/or life form?
 - What treatments are APPLIED across phylogeny and/or seed classes and/or life form?
