@@ -6,6 +6,8 @@
 * I have a note that Christophe finish cleaning chilltempduration, check in on this (and names cleaning for phylogeny)
 * Check in on stuff people said they would do
 
+Misc ideas on questions/analyses ... 
+
 
 ## 26 February 2025
 * Christophe will finish the phylogeny work (and finish cleaning chilltempduration? Forgot to discuss); he's working on it and figuring out if WorldFlora R package will give synonyms
