@@ -1,7 +1,10 @@
 # EGRET check-ins!
 
-## Next check-in: 12 March 2025
-* _Victor and Lizzie will join on Zoom_
+## Next check-in: 26 March 2025
+
+
+## 12 March 2025
+* _Victor and Lizzie joined on Zoom_
 * Check in on ideas for analyses and make sure we clean the data for these possibilities if we think we can/should do them!
 * I have a note that Christophe finish cleaning chilltempduration, check in on this (and names cleaning for phylogeny)
 * Check in on stuff people said they would do
