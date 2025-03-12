@@ -5,3 +5,12 @@ We think our current major questions are...
 3. How similar are cues for seeds versus for leafout (juvenile vs adult)?
 
 In our meeting notes from Retreat Day 1, we have lots of related queries but they all fit within these 3 we think. 
+
+In March 2025, we came up with/dredged up:
+- Local adaptation in seed germination (look for multiple provenances within a study for same species?)
+- Compare responses to environmental versus endogenous (hormonal/seed coating degrading etc.) cues? (From Retreat 1)
+- Evidence that storage is chilling? (Does model output change when you add storage to chilling or just chilling)
+- How similar are temperature ranges in OSPREE for chilling to EGRET cold strat (and etc.) -- what is the range tested? And what is efficiency of different temperatures? 
+- Traits: dispersal traits, seed mass or size (or coating), presence of seed bank, masting!
+- What treatment caused the largest response (including all treatments? Or all non-chemical treatments?) across phylogeny and/or seed classes and/or life form?
+- What treatments are APPLIED across phylogeny and/or seed classes and/or life form?
