@@ -6,7 +6,22 @@
 * I have a note that Christophe finish cleaning chilltempduration, check in on this (and names cleaning for phylogeny)
 * Check in on stuff people said they would do
 
+* Victor: 156 spp in model now (due to changing chilling NA issue) and removed duplicates (but should double check this) -- next up posterior checks and documentation
+* Christophe: Working on synonyms
+* Deirdre is done with respvar cleaning (#25)
+* Mao is working on USDA re-scraping and scraping data
+
 Misc ideas on questions/analyses ... 
+Deirdre is excited about things we maybe we cannot do with data ...
+* Local adaptation in seed germination (multiple provenances within a study?)
+* Traits: dispersal traits, seed mass or size (or coating), presence of seed bank, masting!
+Lizzie
+- What treatment caused the largest response (including all treatments? Or all non-chemical treatments?) across phylogeny and/or seed classes and/or life form?
+- What treatments are APPLIED across phylogeny and/or seed classes and/or life form?
+- Evidence that storage is chilling? (Does model output change when you add storage to chilling or just chilling)
+- Compare responses to environmental versus endogenous (hormonal/seed coating degrading etc.) cues? (From Retreat 1)
+- How similar are temperature ranges in OSPREE for chilling to EGRET cold strat (and etc.) -- what is the range tested? And what is efficiency of different temperatures? 
+
 
 
 ## 26 February 2025
