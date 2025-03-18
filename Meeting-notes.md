@@ -2,6 +2,7 @@
 
 ## Next check-in: 26 March 2025
 
+* Check out issue #25 
 
 ## 12 March 2025
 * _Victor and Lizzie joined on Zoom_
