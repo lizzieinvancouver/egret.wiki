@@ -1,8 +1,12 @@
 # EGRET check-ins!
 
-## Next check-in: 26 March 2025
+## Next check-in: 9 April
 
-* Check out issue #25 
+## 26 March 2025
+* Christophe is working on matching the species to the phylogeny, now with Kew plant database for synonyms
+* Victor is working on model fitting and we agreed we need to clean chemical concentration and look for evidence and theory of unimodel responses by seeds to the conditions we're studying
+* We discussed a few issues in depths with particular cleaning stuff: issue #25, #23, #70
+* Lizzie has stuff to do for #70 (scrape data, and eventually I am supposed to check this work), #79 (check out paper) and ...  I wonder if I am forgetting something as I thought I had three.
 
 ## 12 March 2025
 * _Victor and Lizzie joined on Zoom_
