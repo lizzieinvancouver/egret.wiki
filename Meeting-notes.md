@@ -1,6 +1,8 @@
 # EGRET check-ins!
 
 ## Next check-in: 9 April
+* Be sure to check in on issues: 23, 25, 70
+* Schedule of meetings going forward...
 
 ## 26 March 2025
 * Christophe is working on matching the species to the phylogeny, now with Kew plant database for synonyms
