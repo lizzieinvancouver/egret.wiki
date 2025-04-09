@@ -1,8 +1,12 @@
 # EGRET check-ins!
 
-## Next check-in: 9 April
+## Next check-in: ?? April
+
+
+## 9 April 2025
 * Be sure to check in on issues: 23, 25, 70
-* Schedule of meetings going forward...
+* Schedule of meetings going forward... Lizzie will work on this, people agreed (kindly to 9:30am PST going forward for now)
+* Mao will check why this lines cleanMisc.R `d <- d[-which(d$datasetID == "tang10b" & d$entered.by == "JN"),]` is deleting all data!
 
 ## 26 March 2025
 * Christophe is working on matching the species to the phylogeny, now with Kew plant database for synonyms
