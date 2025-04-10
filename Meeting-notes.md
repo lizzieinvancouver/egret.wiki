@@ -9,7 +9,7 @@
 * Mao will check why this lines cleanMisc.R `d <- d[-which(d$datasetID == "tang10b" & d$entered.by == "JN"),]` is deleting all data!
 
 Lizzie scheduled the next meetings, here are some notes on who might miss when based on the Doodle (minus Dan who I did not wait for a reply from):
-* 23 April (Lizzie may miss) 
+* 23 April (Lizzie probably miss; Victor is on a plane) 
 * 7 May (everyone attends! at 9:30am PDT)
 * 21 May (Victor and Mao iffy) at 9:30am PDT
 * 4 June (everyone attends! Lizzie is staying with Inaki that night so will try to attend...) at 9:30am PDT
