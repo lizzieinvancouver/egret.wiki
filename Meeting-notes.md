@@ -1,6 +1,6 @@
 # EGRET check-ins!
 
-## Next check-in: 23 April at 9:30 PDT
+## Next check-in: 23 April at 10:30am PDT
 
 
 ## 9 April 2025
@@ -10,10 +10,10 @@
 
 Lizzie scheduled the next meetings, here are some notes on who might miss when based on the Doodle (minus Dan who I did not wait for a reply from):
 * 23 April (Lizzie may miss) 
-* 7 May (everyone attends!)
-* 21 May (Victor and Mao iffy)
-* 4 June (everyone attends! Lizzie is staying with Inaki that night so will try to attend...)
-* 18 June (Lizzie may miss)
+* 7 May (everyone attends! at 9:30am PDT)
+* 21 May (Victor and Mao iffy) at 9:30am PDT
+* 4 June (everyone attends! Lizzie is staying with Inaki that night so will try to attend...) at 9:30am PDT
+* 18 June (Lizzie may miss) back to 10:30am PDT?
 * 2 July (Mao is in the field at MORA)
 * 16 July (Lizzie will miss)
 
