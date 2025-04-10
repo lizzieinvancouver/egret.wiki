@@ -1,12 +1,21 @@
 # EGRET check-ins!
 
-## Next check-in: ?? April
+## Next check-in: 23 April at 9:30 PDT
 
 
 ## 9 April 2025
 * Be sure to check in on issues: 23, 25, 70
 * Schedule of meetings going forward... Lizzie will work on this, people agreed (kindly to 9:30am PST going forward for now)
 * Mao will check why this lines cleanMisc.R `d <- d[-which(d$datasetID == "tang10b" & d$entered.by == "JN"),]` is deleting all data!
+
+Lizzie scheduled the next meetings, here are some notes on who might miss when based on the Doodle (minus Dan who I did not wait for a reply from):
+* 23 April (Lizzie may miss) 
+* 7 May (everyone attends!)
+* 21 May (Victor and Mao iffy)
+* 4 June (everyone attends! Lizzie is staying with Inaki that night so will try to attend...)
+* 18 June (Lizzie may miss)
+* 2 July (Mao is in the field at MORA)
+* 16 July (Lizzie will miss)
 
 ## 26 March 2025
 * Christophe is working on matching the species to the phylogeny, now with Kew plant database for synonyms
