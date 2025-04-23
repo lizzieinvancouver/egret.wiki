@@ -1,6 +1,11 @@
 # EGRET check-ins!
 
-## Next check-in: 23 April at 10:30am PDT
+## 23 April 2025
+* Deirdre had a few questions about the USDA data scraping
+- 1. We agree that Total germination (days) (which was a column in Deirdre's tables) in germination_time_days 
+- 2. Confirmed that the unit of the germination_rate column is percent.
+* Mao is continuing to work on the undetected USDA tables and compiling them 
+* Christophe is still having issues with getting the phylogeny names, many of the World Flora functions or tutorials seem to be out of date. Seems increasingly likely we will need to find a manual option! 
 
 
 ## 9 April 2025
