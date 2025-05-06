@@ -1,5 +1,9 @@
 # EGRET check-ins!
 
+## 7 May 2025 (9:30 PDT)
+* Issue 46 (cleaning names)
+* Issue 43 (cleaning rules ... soaking)
+
 ## 23 April 2025
 * Deirdre had a few questions about the USDA data scraping
 - 1. We agree that Total germination (days) (which was a column in Deirdre's tables) in germination_time_days 
