@@ -3,6 +3,7 @@
 ## 7 May 2025 (9:30 PDT)
 * Issue 46 (cleaning names)
 * Issue 43 (cleaning rules ... soaking)
+* Issue 36: Has everyone entered their new USDA data?
 
 ## 23 April 2025
 * Deirdre had a few questions about the USDA data scraping
