@@ -6,12 +6,13 @@
 * Issue 36: Has everyone entered their new USDA data? We decided to all finish by NEXT Friday (16 May)
 * Lizzie wants to check in on some stuff that is not exactly cleaning: issue 28 (time courses) and getting soil temperature data (new issue)
 * Lizzie is back at her spectacularly fun job of trying to get cleaning issues DONE. So see her list below ....
+* Mao is working on organizing where to put methods for USDA scraping -- update _READMEscrapeUSDA.md and the methods file we have
 
 **Lizzie's list**: a special place where (I hope) issues go to close:
-* [Cleaning chill temp and duration (cleanChillTempDuration)](https://github.com/lizzieinvancouver/egret/issues/23#top) -- I think CRD is the one who should check on this now (but the double checking is officially assigned to DL)
-* [germinationTempDuration column (cleanGerminationTempDuration)](https://github.com/lizzieinvancouver/egret/issues/18#top) -- I think maybe this is waiting on DL? But the cleaning is assigned to DL and CRD 
-* Dan seems to be waiting on CRD for cleantreatments (see [What code has been double checked?](https://github.com/lizzieinvancouver/egret/issues/71#top))
-* Updates from DL/CRD/VvDM on [cleaning response variables and values](https://github.com/lizzieinvancouver/egret/issues/25#top)
+* [Cleaning chill temp and duration (cleanChillTempDuration)](https://github.com/lizzieinvancouver/egret/issues/23#top) -- I think CRD is the one who should check on this now (but the double checking is officially assigned to DL) -- UPDATE: DL double checked, CRD double checked. Lizzie will check git issue and hopefully CLOSE!
+* [germinationTempDuration column (cleanGerminationTempDuration)](https://github.com/lizzieinvancouver/egret/issues/18#top) -- I think maybe this is waiting on DL? But the cleaning is assigned to DL and CRD -- DL recalls we discussed this at end of retreat and we think it is fine based on what Victor's code did. Lizzie also will check. 
+* Dan seems to be waiting on CRD for cleantreatments (see [What code has been double checked?](https://github.com/lizzieinvancouver/egret/issues/70#top)) ... CRD will review and update what's up. 
+* Updates from DL/CRD/VvDM on [cleaning response variables and values](https://github.com/lizzieinvancouver/egret/issues/25#top) ... CRD will review and update what's up. 
 * Other things I should add to this list?
 
 ## 23 April 2025
