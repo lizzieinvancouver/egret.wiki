@@ -1,1 +1,1 @@
-Welcome to the oegres wiki!
+Welcome to the EGRET (previously oegres) wiki!
