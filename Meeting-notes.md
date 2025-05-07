@@ -11,6 +11,7 @@ Lizzie's list: a special place where I hope issues go to close:
 * [Cleaning chill temp and duration (cleanChillTempDuration)](https://github.com/lizzieinvancouver/egret/issues/23#top) -- I think CRD is the one who should check on this now (but the double checking is officially assigned to DL)
 * [germinationTempDuration column (cleanGerminationTempDuration)](https://github.com/lizzieinvancouver/egret/issues/18#top) -- I think maybe this is waiting on DL? But the cleaning is assigned to DL and CRD 
 * Dan seems to be waiting on CRD for cleantreatments (see [What code has been double checked?](https://github.com/lizzieinvancouver/egret/issues/71#top))
+* Updates from DL/CRD/VvDM on [cleaning response variables and values](https://github.com/lizzieinvancouver/egret/issues/25#top)
 * Other things I should add to this list?
 
 ## 23 April 2025
