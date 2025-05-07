@@ -9,9 +9,10 @@
 * Mao is working on organizing where to put methods for USDA scraping -- update _READMEscrapeUSDA.md and the methods file we have
 
 **Lizzie's list**: a special place where (I hope) issues go to close:
+* I tried to capture some of this in [What code has been double checked?](https://github.com/lizzieinvancouver/egret/issues/70#top)
 * [Cleaning chill temp and duration (cleanChillTempDuration)](https://github.com/lizzieinvancouver/egret/issues/23#top) -- I think CRD is the one who should check on this now (but the double checking is officially assigned to DL) -- UPDATE: DL double checked, CRD double checked. Lizzie will check git issue and hopefully CLOSE!
 * [germinationTempDuration column (cleanGerminationTempDuration)](https://github.com/lizzieinvancouver/egret/issues/18#top) -- I think maybe this is waiting on DL? But the cleaning is assigned to DL and CRD -- DL recalls we discussed this at end of retreat and we think it is fine based on what Victor's code did. Lizzie also will check. 
-* Dan seems to be waiting on CRD for cleantreatments (see [What code has been double checked?](https://github.com/lizzieinvancouver/egret/issues/70#top)) ... CRD will review and update what's up. 
+* Dan seems to be waiting on CRD for cleantreatments (see [issue](https://github.com/lizzieinvancouver/egret/issues/70#top)) ... CRD will review and update what's up. 
 * Updates from DL/CRD/VvDM on [cleaning response variables and values](https://github.com/lizzieinvancouver/egret/issues/25#top) ... CRD will review and update what's up. 
 * Other things I should add to this list?
 
