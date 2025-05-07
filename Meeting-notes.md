@@ -2,8 +2,8 @@
 
 ## 7 May 2025 (9:30 PDT)
 * Issue 46 (cleaning names)
-* Issue 43 (cleaning rules ... soaking)
-* Issue 36: Has everyone entered their new USDA data?
+* Discussed: issue 43 (cleaning rules ... soaking updated now!)
+* Issue 36: Has everyone entered their new USDA data? We decided to all finish by NEXT Friday (16 May)
 * Lizzie wants to check in on some stuff that is not exactly cleaning: issue 28 (time courses) and getting soil temperature data (new issue)
 * Lizzie is back at her spectacularly fun job of trying to get cleaning issues DONE. So see her list below ....
 
