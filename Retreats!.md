@@ -1,7 +1,7 @@
 # When is the next retreat? 25-30 July!
 
-* 25 July Friday -- on campus
-* 26 July Saturday -- on campus
+* 25 July Friday -- on campus (booked Darwin room -- 303)
+* 26 July Saturday -- on campus (booked Darwin room -- 303)
 * 27 July Sunday -- 9am-ish ferry to Saturna
 * 30 July (Wed) -- 4pm-ish ferry from Saturna (three nights)
 
