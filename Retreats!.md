@@ -2,8 +2,8 @@
 
 * 25 July Friday -- on campus (booked Darwin room -- 303)
 * 26 July Saturday -- on campus (booked Darwin room -- 303)
-* 27 July Sunday -- 9am-ish ferry to Saturna
-* 30 July (Wed) -- 4pm-ish ferry from Saturna (three nights)
+* 27 July Sunday -- 9:15am ferry to Saturna (arrive 11:43am)
+* 30 July (Wed) -- 4:40pm ferry from Saturna (three nights) -- arrive mainland 7:13pm
 
 
 ### We planned around:
