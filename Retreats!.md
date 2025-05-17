@@ -1,8 +1,16 @@
-# When is the next retreat?
+# When is the next retreat? 25-30 July!
+
+* 25 July Friday -- on campus
+* 26 July Saturday -- on campus
+* 27 July Sunday -- 9am-ish ferry to Saturna
+* 30 July (Wed) -- 4pm-ish ferry from Saturna (three nights)
+
+
+### We planned around:
 * CSEE is 6-9 July 
 * Lizzie and Victor are booked through later June
 * Deirdre has some tides to schedule (seriously): 10-11 July, 5-9 August and 28 August - 2 September (for workshop)
-* Dan? 
+
 
 # Retreat 10-15 February 2025
 * BRC rooms: Darwin (303) booked 8-5pm on 10 Feb; Biosciences 4227 booked 8:30-5pm on 11 February (by Deirdre, thank you!) and 8:30-1pm on 12 February
