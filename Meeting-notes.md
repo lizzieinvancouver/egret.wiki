@@ -1,5 +1,17 @@
 # EGRET check-ins!
 
+## Next check-in: 18 June 2025 at 10:30am
+* Back to 10:30am PDT!
+* Lizzie will miss
+
+## 4 June 2025
+* People have re-entered the USDA data with the new template (mostly)
+* We will move meetings back to 10:30am
+* If you have stuff you want to discuss at the retreat, add it [here](https://github.com/lizzieinvancouver/egret/wiki/Retreats!)
+
+## 21 May 2025
+* We had a meeting, going through issues (Lizzie did not take so many notes)
+
 ## 7 May 2025 (9:30 PDT)
 * Issue 46 (cleaning names)
 * Discussed: issue 43 (cleaning rules ... soaking updated now!)
