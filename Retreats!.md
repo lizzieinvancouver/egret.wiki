@@ -9,6 +9,7 @@ _Ferry is booked!_
 
 ### Stuff to discuss
 * [Open access publishing and all its problems and are there any solutions?](https://dynamicecology.wordpress.com/2024/04/29/the-state-of-academic-publishing-in-3-graphs-5-trends-and-4-thoughts/)
+* [Servers](https://www.youtube.com/watch?v=fo6T5BwxFh0)
 
 ### We planned around:
 * CSEE is 6-9 July 
