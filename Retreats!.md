@@ -9,7 +9,8 @@ _Ferry is booked!_
 
 ### Stuff to discuss
 * [Open access publishing and all its problems and are there any solutions?](https://dynamicecology.wordpress.com/2024/04/29/the-state-of-academic-publishing-in-3-graphs-5-trends-and-4-thoughts/)
-* Related, citing MDPI journals or not
+* Related, citing MDPI journals or not. I think is it predatory and so you should not cite it, see [article here.](https://academic.oup.com/rev/article/30/3/405/6348133?login=false)
+* Related to this is predatory journals. There was a useful list of these that was [taken down](https://debunkingdenialism.com/2017/01/16/what-happened-to-jeffrey-bealls-list-of-allegedly-predatory-publishers/), see also [article by Beall](https://www.biochemia-medica.com/en/journal/27/2/10.11613/BM.2017.029) and [Chronicle article](https://www.chronicle.com/article/why-bealls-list-died-and-what-it-left-unresolved-about-open-access/)
 * Updating our [aspirations document](https://github.com/temporalecologylab/labgit/blob/master/expectations/values_aspirations.pdf)
 * [Servers](https://www.youtube.com/watch?v=fo6T5BwxFh0)
 
