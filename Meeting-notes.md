@@ -1,8 +1,13 @@
 # EGRET check-ins!
 
-## Next check-in: 18 June 2025 at 10:30am
-* Back to 10:30am PDT!
-* Lizzie will miss
+## 2 July 2015 at 10:30 am
+* Christophe is on vacation and Mao is in the field 
+
+## 18 June 2025 at 10:30am
+
+* The USDA data has now been scraped and can be added into the larger dataset, next steps are to check that all the cleaning scripts still run---Mao will work on this
+* Christophe is working on splicing in the missing species into the phylogeny, we discussed whether to add a new column of the synonyms to the main data file, but Deirdre's understanding was that is is not necessary and he could just change the tip names in the code to match what is in egret (ie the species names that we have already cleaned).
+* Victor is updating the tree, he is running the code from Isidora but it is very slow and needs to be run multiple times. Since this is a commonly used tree and one we are likely to use again we agreed it is probably worth making the whole tree ultrametric one doing it once rather than multiple times over the years.
 
 ## 4 June 2025
 * People have re-entered the USDA data with the new template (mostly)
