@@ -1,7 +1,12 @@
 # EGRET check-ins!
 
 ## 2 July 2015 at 10:30 am
-* Christophe is on vacation and Mao is in the field 
+* Christophe is on vacation and Mao is in the field, but Mao came! It was really fun to see her and she reported that she is working on the USDA data and it is merging but she needs to clean it more to break out warm and cold strat in other tables but she hopes to have it done for the retreat.
+* Dan is in his UMD office! 
+* Victor worked on making the phylogeny ultrametric, which we did not need to do. 
+* Lizzie is working on double-checking issues, it's dull and she thanks Victor and Deirdre for staying after with her to discuss them. 
+* We discussed retreat logistics too. 
+* Also, we're using Teams for our egret papers folder now! Stop using Google Drive. 
 
 ## 18 June 2025 at 10:30am
 
