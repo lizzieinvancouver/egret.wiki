@@ -7,6 +7,9 @@
 
 _Ferry is booked!_
 
+Food planning is [in issue 86](https://github.com/lizzieinvancouver/egret/issues/86)
+
+
 ### Stuff to discuss
 * [Open access publishing and all its problems and are there any solutions?](https://dynamicecology.wordpress.com/2024/04/29/the-state-of-academic-publishing-in-3-graphs-5-trends-and-4-thoughts/)
 * Related, citing MDPI journals or not. I think is it predatory and so you should not cite it, see [article here.](https://academic.oup.com/rev/article/30/3/405/6348133?login=false)
