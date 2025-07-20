@@ -15,6 +15,7 @@ Food planning is [in issue 86](https://github.com/lizzieinvancouver/egret/issues
 * Related, citing MDPI journals or not. I think is it predatory and so you should not cite it, see [article here.](https://academic.oup.com/rev/article/30/3/405/6348133?login=false)
 * Related to this is predatory journals. There was a useful list of these that was [taken down](https://debunkingdenialism.com/2017/01/16/what-happened-to-jeffrey-bealls-list-of-allegedly-predatory-publishers/), see also [article by Beall](https://www.biochemia-medica.com/en/journal/27/2/10.11613/BM.2017.029) and [Chronicle article](https://www.chronicle.com/article/why-bealls-list-died-and-what-it-left-unresolved-about-open-access/)
 * Updating our [aspirations document](https://github.com/temporalecologylab/labgit/blob/master/expectations/values_aspirations.pdf)
+* Developing new rules of the use of generative AI in the lab, including in our writing ([my thoughts here](https://statmodeling.stat.columbia.edu/2025/07/18/i-am-no-longer-chairing-defenses-or-joining-committees-where-students-use-generative-ai-for-their-writing/))
 * [Servers](https://www.youtube.com/watch?v=fo6T5BwxFh0)
 
 ### We planned around:
