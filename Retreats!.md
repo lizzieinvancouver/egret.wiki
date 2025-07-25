@@ -6,6 +6,9 @@
 * 30 July Wednesday -- 4:40pm ferry from Saturna (three nights) -- arrive mainland 7:13pm
 
 _Ferry is booked!_
+* We need to arrive by 8:30am Sunday (27 July) at the latest
+* The drive from my house is 30-45 minutes for Sunday mornings according to Google Maps.
+* I suggest we leave my house by 7:15am (assuming we will then pick up Victor and Mao). 
 
 Food planning is [in issue 86](https://github.com/lizzieinvancouver/egret/issues/86)
 
