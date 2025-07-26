@@ -77,3 +77,4 @@ Incomplete list for yourself to pack:
 * Good walking shoes
 * Earplugs/eye mask (for sleeping)
 * Headlamp
+* Towel and sheets (for Judy's cabin)
