@@ -68,7 +68,7 @@ From the lab:
 * a spare lab laptop if we have one (for using to project calls etc.)
 * camping lamp maybe
 * cooler maybe
-* Seeds (by Baskin and Baskin)
+* _Seeds_ (by Baskin and Baskin)
 
 Incomplete list for yourself to pack:
 * Slippers (winter)
