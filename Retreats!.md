@@ -66,6 +66,9 @@ From the lab:
 * powerstrip for plugging in computers
 * good to include a couple lab headlamps and extra headlamp batteries 
 * a spare lab laptop if we have one (for using to project calls etc.)
+* camping lamp maybe
+* cooler maybe
+* Seeds (by Baskin and Baskin)
 
 Incomplete list for yourself to pack:
 * Slippers (winter)
