@@ -1,6 +1,6 @@
 # EGRET check-ins!
 
-## 16 July 2015 at 10:30 am
+## 16 July 2025 at 10:30 am
 * Lizzie is at a defence
 * Christophe is in Smithers
 * Deirdre worked on the retreat meal plan and updated the grocery list
@@ -9,7 +9,7 @@
 * Victor has been working on his issues. There are still examples where dormancyDuration and dormancyTemp are 0 but they should have values and we need to check the paper again. Victor will make a list of studies that have this issue and let us know if he needs help.
 * Dan will be ready to jump back in after the retreat
 
-## 2 July 2015 at 10:30 am
+## 2 July 2025 at 10:30 am
 * Christophe is on vacation and Mao is in the field, but Mao came! It was really fun to see her and she reported that she is working on the USDA data and it is merging but she needs to clean it more to break out warm and cold strat in other tables but she hopes to have it done for the retreat.
 * Dan is in his UMD office! 
 * Victor worked on making the phylogeny ultrametric, which we did not need to do. 
