@@ -20,7 +20,7 @@ These are Lizzie's notes from around noon of the last day of the retreat ...
 
 4. We never decided what version of cold strat to use (or warm strat for that matter): sum of cold strat somehow like chilling is done (cold strat units) or just days in some range (which is what we are currently doing). 
 
-5. There was a brief discussion of concept papers, but mainly on their logistics and not on topics. 
+5. There was a brief discussion of concept papers, but mainly on their logistics and not on topics. I personally think that any minute now they will naturally blossom alongside the data paper(s). We just need to break free from a cleaning mindset. It's coming ....
 
 
 ## 16 July 2025 at 10:30 am
