@@ -1,5 +1,28 @@
 # EGRET check-ins!
 
+## 30 July 2025 Update from the retreat!
+These are Lizzie's notes from around noon of the last day of the retreat ...
+
+1. We made a lot of cleaning progress! 
+* We think cleanAll and everything in it is basically done. 
+* We decided we have scraped enough and will not rescrape or scrape additional tables etc. unless there is a major reason to [see info here](https://github.com/lizzieinvancouver/egret/issues/88)
+* We also have the USDA data pretty clean and mergeable with EGRET though some issues are showing up... see [issue 53](https://github.com/lizzieinvancouver/egret/issues/53) and maybe [issue 91](https://github.com/lizzieinvancouver/egret/issues/91)
+
+2. We talked about models to address what are the germination responses to different cues? With a big focus on warm strat (and its complexities, see [issue 89](https://github.com/lizzieinvancouver/egret/issues/89)). 
+* A lot of this is on the giant post-it note flipchart but I will try to summarize
+* There is a debate on whether warm strat that happens just before germination (incubation) should be added to the variables for germination temperature and germination duration (called Deirdre's definition) or somehow included separately (the idea that germination is different than warm strat is called Mao's definition).
+* Or! We could just use the decision rules to select out the warm strat treatment with either the most cold strat x germ treatments or max response (if treatment num is the same). Victor is running that model now.... 
+
+3. Other model ideas included:
+* The "abundant zero model" as we called it, where we have germ temp and germ duration and cold strat (in days) as predictors PLUS warm strat in days ... and we deal with warm strat in days as being mostly 0 since few studies did it. We think this would be the best model to test for the different ideas of how to include warm strat (see 2). 
+* Victor does not like this model because he thinks we should do the same for other things too, like scarification, which lead to the 'scarified abundant zero model' where we also add a binary (scarified or not) variable. 
+* I started pushing for a model that Victor suggested with just days and temperature -- add up all the days, and take a weighted temperature across them. Two variables! 
+
+4. We never decided what version of cold strat to use (or warm strat for that matter): sum of cold strat somehow like chilling is done (cold strat units) or just days in some range (which is what we are currently doing). 
+
+5. There was a brief discussion of concept papers, but mainly on their logistics and not on topics. 
+
+
 ## 16 July 2025 at 10:30 am
 * Lizzie is at a defence
 * Christophe is in Smithers
