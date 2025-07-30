@@ -8,6 +8,7 @@
 * Mao is working on cleaning the USDA data. One potential issue is that we do not have a warm strat column in egret, but there is one in usda, we could either drop this when we merge it or create one in egret
 * Victor has been working on his issues. There are still examples where dormancyDuration and dormancyTemp are 0 but they should have values and we need to check the paper again. Victor will make a list of studies that have this issue and let us know if he needs help.
 * Dan will be ready to jump back in after the retreat
+* Dan had an exciting idea for concept papers a concept paper discussing the importance of publishing failed trial data since it is still important to know how commonly germinated species will germinate under non-optimal conditions.
 
 ## 2 July 2025 at 10:30 am
 * Christophe is on vacation and Mao is in the field, but Mao came! It was really fun to see her and she reported that she is working on the USDA data and it is merging but she needs to clean it more to break out warm and cold strat in other tables but she hopes to have it done for the retreat.
