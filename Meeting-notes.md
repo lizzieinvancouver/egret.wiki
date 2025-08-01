@@ -1,5 +1,7 @@
 # EGRET check-ins!
 
+## Next check-in: 13 August at 10:30am PDT
+
 ## 30 July 2025 Update from the retreat!
 These are Lizzie's notes from around noon of the last day of the retreat ...
 
