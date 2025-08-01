@@ -1,4 +1,4 @@
-We think our current major questions are...
+## We think our current major questions are...
 
 1. What are the germination responses to different cues? (We may want to standardize within each study first; for example take germination rate for control -- or highest rate -- and compare each treatment within the study to it ... then we can worry slightly less about whether `germination rate' is the same in all studies).
 2. Do seed dormancy classes line up with more quantitative and fine-scaled approaches? (Do we need to answer this? We could just say that phylogeny absorbs this variation for us. See also [notes from Feb 2025 retreat](https://github.com/lizzieinvancouver/egret/wiki/Meeting-notes#seed-dormancy-class-question))
@@ -6,7 +6,19 @@ We think our current major questions are...
 
 In our meeting notes from Retreat Day 1, we have lots of related queries but they all fit within these 3 we think. 
 
-In March 2025, we came up with/dredged up:
+## Sets of questions to review ...
+
+### In July 2025 (end of retreat) we brainstormed ...
+* How will germination change with climate change? (And what does it mean for coexistence!?)
+* How do cold and warm strat change with climate change? Especially fluctuating cold and warm strat (which Mao got into during this retreat)?
+* The Macroecology of Seed Germination! Including ... the diversity of cues across biomes (and dormancy classes): do harsh conditions mean you end up with the same cues and benign environments allow niche diversity via seed cues
+* Do we believe in dormancy classes? How can one species be ND and PD?
+* Do invasive species have different cues?
+* How similar are cues for seeds versus for leafout (juvenile vs adult)?
+* Do traits predict germination cues? Seed mass, seed size, dispersal mode, pollination mode, masting
+* Fruiting phenology vs germination (this is the Baskins' thing somewhat? Asks Lizzie)
+
+### In March 2025, we came up with/dredged up:
 - Local adaptation in seed germination (look for multiple provenances within a study for same species?)
 - Compare responses to environmental versus endogenous (hormonal/seed coating degrading etc.) cues? (From Retreat 1)
 - Evidence that storage is chilling? (Does model output change when you add storage to chilling or just chilling)
