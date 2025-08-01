@@ -11,7 +11,7 @@ In our meeting notes from Retreat Day 1, we have lots of related queries but the
 ### In July 2025 (end of retreat) we brainstormed ...
 * How will germination change with climate change? (And what does it mean for coexistence!?)
 * How do cold and warm strat change with climate change? Especially fluctuating cold and warm strat (which Mao got into during this retreat)?
-* The Macroecology of Seed Germination! Including ... the diversity of cues across biomes (and dormancy classes): do harsh conditions mean you end up with the same cues and benign environments allow niche diversity via seed cues
+* The Macroecology of Seed Germination! Including ... the diversity of cues across biomes (and dormancy classes): do harsh conditions mean you end up with the same cues and benign environments allow niche diversity via seed cues (FYI, there's a macroecology of seedbanks paper)
 * Do we believe in dormancy classes? How can one species be ND and PD?
 * Do invasive species have different cues?
 * How similar are cues for seeds versus for leafout (juvenile vs adult)?
