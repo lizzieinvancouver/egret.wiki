@@ -9,6 +9,7 @@ These are Lizzie's notes from around noon of the last day of the retreat ...
 * We think cleanAll and everything in it is basically done. 
 * We decided we have scraped enough and will not rescrape or scrape additional tables etc. unless there is a major reason to [see info here](https://github.com/lizzieinvancouver/egret/issues/88)
 * We also have the USDA data pretty clean and mergeable with EGRET though some issues are showing up... see [issue 53](https://github.com/lizzieinvancouver/egret/issues/53) and maybe [issue 91](https://github.com/lizzieinvancouver/egret/issues/91)
+* We closed 15 or more issues! And we opened <15 issues. So, there!
 
 2. We talked about models to address what are the germination responses to different cues? With a big focus on warm strat (and its complexities, see [issue 89](https://github.com/lizzieinvancouver/egret/issues/89)). 
 * A lot of this is on the giant post-it note flipchart but I will try to summarize
