@@ -1,6 +1,18 @@
 # EGRET check-ins!
 
-## Next check-in: 13 August at 10:30am PDT
+## Next check-in: 27 August or 3 September?
+Deirdre will be in the field (on a fancy island where only celebrities go) the 27th of August, so we could re-planify the meeting for the 3 Sept.
+
+Victor won't be here neither 27 Aug nor 3 Sept (shame!)
+
+## 13 August at 10:30am PDT
+
+- Christophe: issue #48, for now he did a figure with a very high-level of precision. We discussed the fact that we want something more summarized, and likely focused only scarification/stratification/germination variations. The idea is to identify studies with different provenances that have  #scar. > 1, #strat. > 1 etc.
+
+- Deirdre: focus on EGRET+USDA data! Has reordered the cleaning script for USDA, because the current pipeline was not doing a good job.
+Also spotted 20 tables with chilling, but for which chilling was not scrapped? Need to check with Mao why these chilling data are missing (maybe code issue)
+
+- Victor: ran the two abundant-Os models. Since Mao's results make more sense, maybe we should stick with how warm. strat. is defined in the paper. Also, seems fine to include the warm. strat. even with a lot of 0s, only got small ESS (makes sense). Currently doing the visual checking (see issue #94)
 
 ## 30 July 2025 Update from the retreat!
 These are Lizzie's notes from around noon of the last day of the retreat ...
