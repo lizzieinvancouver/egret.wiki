@@ -12,7 +12,7 @@ Victor won't be here neither 27 Aug nor 3 Sept (shame!)
 - Deirdre: focus on EGRET+USDA data! Has reordered the cleaning script for USDA, because the current pipeline was not doing a good job.
 Also spotted 20 tables with chilling, but for which chilling was not scrapped? Need to check with Mao why these chilling data are missing (maybe code issue)
 
-- Victor: ran the two abundant-0s models. Since Mao's results make more sense, maybe we should stick with how warm. strat. is defined in the paper. Also, seems fine to include the warm. strat. even with a lot of 0s, only got small ESS (makes sense). Currently doing the visual checking (see issue #94)
+- Victor: ran the two abundant-0s models. Since Mao's results make more sense, maybe we should stick with how warm. strat. is defined in the papers. Also, seems fine to include the warm. strat. even with a lot of 0s, only got small ESS (makes sense). Currently doing the visual checking (see issue #94)
 
 ## 30 July 2025 Update from the retreat!
 These are Lizzie's notes from around noon of the last day of the retreat ...
