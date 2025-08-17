@@ -1,7 +1,7 @@
 # EGRET check-ins!
 
-## Next check-in: 27 August or 3 September?
-Deirdre will be in the field (on a fancy island where only celebrities go) the 27th of August, so we could re-planify the meeting for the 3 Sept.
+## Next check-in: 27 August at 10:30am PDT
+Deirdre will be in the field (on a fancy island where only celebrities go) the 27th of August, but Lizzie is away 3 September so we will stick with two weeks!
 
 Victor won't be here neither 27 Aug nor 3 Sept (shame!)
 
