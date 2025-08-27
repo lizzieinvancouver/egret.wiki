@@ -1,6 +1,17 @@
 # EGRET check-ins!
 
-## Next check-in: 27 August at 10:30am PDT
+## Next check-in: 10 September 2025 at 10:30am PDT
+
+## 27 August at 10:30am PDT
+
+* Abundant zeros model and warm strat -- we discussed moving forward with one of the abundant zeros models, but not just running off with it, maybe considering how it compares to simpler model first. Issue updated. 
+* USDA data -- Discussed what the issue is, sounds like data is locked in main text? Lizzie will follow up but said we should get more people scraping, merging and plotting for USDA. Dan is happy to help with this!
+* Plotting treatments (32) Discussed, Lizzie will add notes to issues
+* Provenance plotting (48), seems close! Christophe updated issue and will make a few plots, scarification is out but we may have some variation in strat stuff
+* Retreat plan is 9-13 (or 14?) February!
+
+### Folks who were away ...
+
 Deirdre will be in the field (on a fancy island where only celebrities go) the 27th of August, but Lizzie is away 3 September so we will stick with two weeks!
 
 Victor won't be here neither 27 Aug nor 3 Sept (shame!)
