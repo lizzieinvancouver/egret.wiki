@@ -1,6 +1,14 @@
 # EGRET check-ins!
 
-## Next check-in: 10 September 2025 at 10:30am PDT
+## Next check-in: 24 September 2025 at 10:30am PDT
+
+## 10 September 2025
+
+* Lizzie booked a place for the retreat (she should also book a BRC room)
+* Mao worked on issue #32 and will update the figure
+* Christophe worked on issue #48 (and white space issue)
+* Deirdre will add some notes to issue #91 and we'll check tables and update the USDA data (soon)
+* Next tasks are likely to be visualizing and analysis so folks should work on that!
 
 ## 27 August at 10:30am PDT
 
