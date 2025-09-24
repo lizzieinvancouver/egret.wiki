@@ -1,6 +1,12 @@
 # EGRET check-ins!
 
-## Next check-in: 24 September 2025 at 10:30am PDT
+## Next check-in: TBA
+
+## 24 September 2025 at 10:30am PDT
+* We talked for a long time about issue 91 (entering USDA data)
+* We also discussed the models (issue 92) and think we should 'pick' a model later. 
+* Everyone like Mao's tree!
+* We're approaching check-ins being less useful and will plan to switch it up soon. 
 
 ## 10 September 2025
 
