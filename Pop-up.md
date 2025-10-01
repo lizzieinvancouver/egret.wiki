@@ -4,7 +4,7 @@ For fall 2025, we will pop up! Meaning we will stand up small teams who will acc
 The teams are:
 * [Team provenance](https://github.com/lizzieinvancouver/egret/milestone/1) -- Christophe, Mao, Victor
 * [Team USDA](https://github.com/lizzieinvancouver/egret/milestone/2) -- Dan, Deirdre, Mao
-* [Team effect sizes](https://github.com/lizzieinvancouver/egret/milestone/3)
+* [Team effect sizes](https://github.com/lizzieinvancouver/egret/milestone/3) -- Lizzie, Victor
 
 How you organize your teams and work together is up to you, so long as you make amazing project (ideally accomplish your milestone) by 3 December or sooner!
 
