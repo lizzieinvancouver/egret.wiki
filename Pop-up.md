@@ -1,3 +1,4 @@
+## Pop what? 
 For fall 2025, we will pop up! Meaning we will stand up small teams who will accomplish large tasks. 
 
 The teams are:
