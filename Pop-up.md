@@ -10,6 +10,8 @@ How you organize your teams and work together is up to you, so long as you make 
 
 I set up milestones with a couple issues, you can add more issues!
 
+[Go like a tiger flying through the sky!](https://www.youtube.com/watch?v=WLNMXI9-fWE)
+
 Deadlines:
 * 3 October: Assign a team leader who is responsible for keeping the team moving and reporting out
 * 17 October: First report out -- on this wiki page, provide a short update on what you have done and next steps
