@@ -19,7 +19,7 @@ Deadlines:
 * 3 December: Give a short report out at the meeting (10:30am PDT)
 
 ## Team leaders (assigned by 3 October)
-
+**Team provenance**: Christophe
 ## Report out 1 (17 October 2025)
 
 ## Report out 2 (7 November 2025)
