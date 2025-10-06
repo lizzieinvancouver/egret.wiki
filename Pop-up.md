@@ -20,6 +20,8 @@ Deadlines:
 
 ## Team leaders (assigned by 3 October)
 **Team provenance**: Christophe
+**Team effect sizes**: Lizzie
+
 ## Report out 1 (17 October 2025)
 
 ## Report out 2 (7 November 2025)
