@@ -19,8 +19,8 @@ Deadlines:
 * 3 December: Give a short report out at the meeting (10:30am PDT)
 
 ## Team leaders (assigned by 3 October)
-**Team provenance**: Christophe
-**Team effect sizes**: Lizzie
+* **Team provenance**: Christophe
+* **Team effect sizes**: Lizzie
 
 ## Report out 1 (17 October 2025)
 
