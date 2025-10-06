@@ -21,6 +21,7 @@ Deadlines:
 ## Team leaders (assigned by 3 October)
 * **Team provenance**: Christophe
 * **Team effect sizes**: Lizzie
+* **Team USDA**: Mao
 
 ## Report out 1 (17 October 2025)
 
