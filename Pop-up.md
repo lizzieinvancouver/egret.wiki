@@ -24,5 +24,21 @@ Deadlines:
 * **Team USDA**: Mao
 
 ## Report out 1 (17 October 2025)
+* **Team USDA**:
 
-## Report out 2 (7 November 2025)
+We discussed our ultimate goal for this pop-up group:
+We want to investigate how similar how similar are cues (chilling) for seeds germination versus for leafout. To do this, we plan to run the similar model we used for OSPREE with USDA data (full dataset and subset data with overlapping species).
+
+To accomplish this, here are the tasks we’ll work on before our next meeting:
+
+* Clean and prepare relevant columns for modeling
+
+Variables: chillDuration, germTemp, photoperiod (check data availability, we might drop this since it's less important for germination than for budburst), samples, pretreatment (we may simplify non-chilling pretreatments to a binary Y/N) (Mao)
+
+* Adapt the OSPREE model for USDA data
+
+Check for the parameters in the OSPREE model and adapt them for USDA, also check on how to incorporate phylogeny in the model for USDA. (Dan)
+
+* Create visualizations for USDA data
+
+Check on the columns we want to include in the model, decide on which columns will eventually going to the model and which columns (pretreatment) need some twists (Deirdre)
