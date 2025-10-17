@@ -42,3 +42,13 @@ Check for the parameters in the OSPREE model and adapt them for USDA, also check
 * Create visualizations for USDA data
 
 Check on the columns we want to include in the model, decide on which columns will eventually going to the model and which columns (pretreatment) need some twists (Deirdre)
+
+
+* **Team Provenance**:
+Mao and Victor discussed goals last week (I was on holidays). Here they are:
+- Check decision rules, what we want in the model is chilling unit, germ duration and germ temp---in progress
+- Adapt the model (first without phylogeny)---in progress
+- Get a subset of data of all the studies that have species from multiple provenances---done
+- Close issue #48 and clean corresponding code---in progress
+
+We will meet next week to assign tasks to each of us. 
