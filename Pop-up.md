@@ -24,7 +24,7 @@ Deadlines:
 * **Team USDA**: Mao
 
 ## Report out 1 (17 October 2025)
-* **Team USDA**:
+#### Team USDA:
 
 We discussed our ultimate goal for this pop-up group:
 We want to investigate how similar how similar are cues (chilling) for seeds germination versus for leafout. To do this, we plan to run the similar model we used for OSPREE with USDA data (full dataset and subset data with overlapping species).
@@ -44,7 +44,7 @@ Check for the parameters in the OSPREE model and adapt them for USDA, also check
 Check on the columns we want to include in the model, decide on which columns will eventually going to the model and which columns (pretreatment) need some twists (Deirdre)
 
 
-* **Team Provenance**:
+### Team Provenance
 Mao and Victor discussed goals last week (I was on holidays). Here they are:
 - Check decision rules, what we want in the model is chilling unit, germ duration and germ temp---in progress
 - Adapt the model (first without phylogeny)---in progress
@@ -52,3 +52,7 @@ Mao and Victor discussed goals last week (I was on holidays). Here they are:
 - Close issue #48 and clean corresponding code---in progress
 
 We will meet next week to assign tasks to each of us. 
+
+### Team biggest effect:
+
+* Victor and I met last week and put our plan on [issue 95](https://github.com/lizzieinvancouver/egret/issues/95).
