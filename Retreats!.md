@@ -1,4 +1,14 @@
-# When is the next retreat? 25-30 July!
+# Next retreat is 9-13 February 2025 
+
+See also [git issue #93](https://github.com/lizzieinvancouver/egret/issues/93)
+
+* Monday, 9 February -- Darwin room (BRC 303) booked 8:30-6pm
+* Tuesday, 10 February -- Darwin room (BRC 303) booked 8:30-2pm -- then leave for Pemberton
+* Wednesday to Friday, 11-13 February in Pemberton!
+
+[Useful link for team building exercises](https://www.sessionlab.com/library) and/or we can do slideshow karaoke
+
+# Last retreat was 25-30 July 2025!
 
 * 25 July Friday -- on campus (booked Darwin room -- 303)
 * 26 July Saturday -- on campus (booked Darwin room -- 303)
