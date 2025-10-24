@@ -1,4 +1,4 @@
-# Next retreat is 9-13 February 2025 
+# Next retreat is 9-13 February 2025!
 
 See also [git issue #93](https://github.com/lizzieinvancouver/egret/issues/93)
 
