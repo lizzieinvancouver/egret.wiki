@@ -56,3 +56,8 @@ We will meet next week to assign tasks to each of us.
 ### Team biggest effect:
 
 * Victor and I met last week and put our plan on [issue 95](https://github.com/lizzieinvancouver/egret/issues/95).
+
+## Report out 1 (7 November 2025)
+### Team USDA:
+### Team Provenance
+### Team biggest effect:
