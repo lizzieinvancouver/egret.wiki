@@ -59,5 +59,11 @@ We will meet next week to assign tasks to each of us.
 
 ## Report out 2 (7 November 2025)
 ### Team USDA:
-### Team Provenance
+### Team Provenance:
+- Check decision rules, what we want in the model is chilling unit, germ duration and germ temp---Done
+The subset of datasetIDstudies with multiple provenances of a given species was created and Victor adapted the decision rules to this subset of data and we "obtain 1324 lines of data, from 23 papers, with 17 different genera".
+- Adapt the model (first without phylogeny)---in progress
+We will meet before the next pop up when Victor is back in town and discuss this and what each of us will be responsible of. 
+- Close issue #48 and clean corresponding code---pretty much done, waiting for confirmation.
+
 ### Team biggest effect:
