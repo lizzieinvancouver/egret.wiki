@@ -59,6 +59,9 @@ We will meet next week to assign tasks to each of us.
 
 ## Report out 2 (7 November 2025)
 ### Team USDA:
+- Dan ran the model of forcing and chilling sensitivity for buds (OSPREE) vs. mean chilling duration and mean day temperature for the overlapping species between OSPREE and USDA, and interestingly found an inverse relationship, (i.e species with high chilling sensitivity typically have shorter stratification durations applied to seeds, and species with high forcing sensitivity typically have lower germination temperatures applied).
+- Mao pruned the phylogeny tree for only the overlapping species between two dataset
+- Deirdre made some visualization with for the data and checked for the data availability for different variables, see[issue 97](https://github.com/lizzieinvancouver/egret/issues/97)
 ### Team Provenance:
 - Check decision rules, what we want in the model is chilling unit, germ duration and germ temp---Done
 The subset of datasetIDstudies with multiple provenances of a given species was created and Victor adapted the decision rules to this subset of data and we "obtain 1324 lines of data, from 23 papers, with 17 different genera".
