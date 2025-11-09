@@ -70,3 +70,6 @@ We will meet before the next pop up when Victor is back in town and discuss this
 - Close issue #48 and clean corresponding code---pretty much done, waiting for confirmation.
 
 ### Team biggest effect:
+- Victor has been doing all the work on this so far, with Lizzie as a silent partner
+- We're currently working through what to do when there are multiple maxes and mins
+- You can see progress [in issue 95](https://github.com/lizzieinvancouver/egret/issues/95)
