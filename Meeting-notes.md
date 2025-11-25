@@ -5,7 +5,7 @@
 Be ready to describe for your team (in under 10 minutes):
 * Reminder of your goal/question
 * Major progress and where you're at now 
-* Next steps
+* Next steps, including any help you need
 
 ## 24 September 2025 at 10:30am PDT
 * We talked for a long time about issue 91 (entering USDA data)
