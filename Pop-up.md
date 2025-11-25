@@ -16,7 +16,7 @@ Deadlines:
 * 3 October: Assign a team leader who is responsible for keeping the team moving and reporting out
 * 17 October: First report out -- on this wiki page, provide a short update on what you have done and next steps
 * 7 November: Second report out -- on this wiki page, provide a short update on what you have done since 17 October next steps
-* 3 December: Give a short report out at the meeting (10:30am PDT)
+* 3 December: Give a short report out at the meeting (10:30am), see [here](https://github.com/lizzieinvancouver/egret/wiki/Meeting-notes)
 
 ## Team leaders (assigned by 3 October)
 * **Team provenance**: Christophe
