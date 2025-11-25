@@ -2,6 +2,11 @@
 
 ## Next major team meeting: 3 December at 10am PDT
 
+Be ready to describe for your team:
+* Reminder of your goal/question
+* Major progress and where you're at now 
+* Next steps
+
 ## 24 September 2025 at 10:30am PDT
 * We talked for a long time about issue 91 (entering USDA data)
 * We also discussed the models (issue 92) and think we should 'pick' a model later. 
