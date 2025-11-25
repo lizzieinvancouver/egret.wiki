@@ -1,6 +1,6 @@
 # EGRET check-ins!
 
-## Next major team meeting: 3 December at 10:30am PDT
+## Next major team meeting: 3 December at 10am PDT
 
 ## 24 September 2025 at 10:30am PDT
 * We talked for a long time about issue 91 (entering USDA data)
