@@ -1,8 +1,8 @@
 # EGRET check-ins!
 
-## Next major team meeting: 3 December at 10am PDT
+## Next major team meeting: 3 December at 10:30am PDT
 
-Be ready to describe for your team:
+Be ready to describe for your team (in under 10 minutes):
 * Reminder of your goal/question
 * Major progress and where you're at now 
 * Next steps
