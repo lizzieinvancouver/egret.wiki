@@ -6,6 +6,12 @@
 
 In our meeting notes from Retreat Day 1, we have lots of related queries but they all fit within these 3 we think. 
 
+## Some paper ideas from December 2025
+
+* Temporal Janzen-Connell concept paper
+* Conservation of cues across life stages concept paper
+* Fit covar(space) for provenances
+
 ## Sets of questions to review ...
 
 ### In July 2025 (end of retreat) we brainstormed ...
