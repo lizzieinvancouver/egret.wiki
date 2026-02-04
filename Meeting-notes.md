@@ -1,5 +1,14 @@
 # EGRET check-ins!
 
+# Retreat schedule for February 2026
+
+Group check-ins
+* 10am Monday (Dan may be a little late)
+* 9:30am Tuesday
+* 10am Wed
+* 9:30am Thursday
+* TBA Friday before we check out
+
 ## Next major team meeting: 3 December at 10:30am PDT
 
 Be ready to describe for your team (in under 10 minutes):
