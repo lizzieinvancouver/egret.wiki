@@ -3,11 +3,17 @@
 # Retreat schedule for February 2026
 
 Group check-ins
-* 10am Monday (Dan may be a little late)
+* 10am Monday (Dan may be a little late, Deirdre is busy at 1pm)
 * 9:30am Tuesday
 * 10am Wed
 * 9:30am Thursday
-* TBA Friday before we check out
+* TBA Friday before we check out (Deirdre can join maybe!)
+
+## Monday
+9:30am - check in all git issues after Eleonore check-in
+10am - Full group meeting with Dan on goals for retreat -- including discuss the model
+4pm - done!
+
 
 ## Next major team meeting: 3 December at 10:30am PDT
 
