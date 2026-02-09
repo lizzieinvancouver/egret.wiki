@@ -2,17 +2,33 @@
 
 # Retreat schedule for February 2026
 
-## 9 February 2026, 10 am meeting
-* Review questions as a team -- any additional ones bubbling up?
-* Review potential new model -- see [issue #98](https://github.com/lizzieinvancouver/egret/issues/98), especially the functional form
-* Discuss USDA work -- issues 97 and 99 and next steps
-
-Group check-ins
-* 10am Monday (Dan may be a little late, Deirdre is busy at 1pm; Mao is busy 12-1:30)
+Group check-ins upcoming: 
+* 2pm (ish) Monday
 * 9:30am Tuesday
 * 10am Wed
 * 9:30am Thursday
 * TBA Friday before we check out (Deirdre can join maybe!)
+
+## 9 February 2026, 10 am meeting (notes for the day: Deirdre is busy at 1pm; Mao is busy 12-1:30)
+_Agenda_
+* Review questions as a team -- any additional ones bubbling up?
+* Review potential new model -- see [issue #98](https://github.com/lizzieinvancouver/egret/issues/98), especially the functional form
+* Discuss USDA work -- issues 97 and 99 and next steps
+
+_What we discussed!_
+
+We went through the [questions we have](https://github.com/lizzieinvancouver/egret/wiki/Questions). We're still trying on the top three, of all the remaining ones there was interest around:
+
+* Temporal assembly of germination -- how synchronous are species over time and how does that change across environments?
+* How will germination change with climate change? (And what does it mean for coexistence!?)
+* How do cold and warm strat change with climate change? Especially fluctuating cold and warm strat (which Mao got into during this retreat)?
+* The Macroecology of Seed Germination! Including ... the diversity of cues across biomes (and dormancy classes): do harsh conditions mean you end up with the same cues and benign environments allow niche diversity via seed cues (FYI, there's a macroecology of seedbanks paper)
+
+So we'll work harder on that soil temperature data and maybe also pull presence/absence data. 
+
+Fun fact, according to Dan -- the Baskins say you should never run germination experiment beyond 3 weeks. That's crazy, man.
+
+We also discussed the USDA work, see issues for updates there. 
 
 ## Monday
 9:30am - check in all git issues after Eleonore check-in
