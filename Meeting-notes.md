@@ -9,7 +9,7 @@ Group check-ins upcoming:
 * 9:30am Thursday
 * TBA Friday before we check out (Deirdre can join maybe!)
 
-## 9 February 2026, 10 am meeting (notes for the day: Deirdre is busy at 1pm; Mao is busy 12-1:30)
+## 9 February 2026, 10 am meeting (notes for the day: Deirdre is busy at 1pm; Mao is busy 12-1:30; Lizzie & Victor are busy 12:30-1:15pm)
 _Agenda_
 * Review questions as a team -- any additional ones bubbling up?
 * Review potential new model -- see [issue #98](https://github.com/lizzieinvancouver/egret/issues/98), especially the functional form
