@@ -8,7 +8,7 @@ In our meeting notes from Retreat Day 1, we have lots of related queries but the
 
 ## Some paper ideas from December 2025
 
-* Temporal Janzen-Connell concept paper
+* Temporal Janzen-Connell concept paper (are there phenological escape windows, germinate before adult but not too far off)
 * Conservation of cues across life stages concept paper
 * Fit covar(space) for provenances
 
