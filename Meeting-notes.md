@@ -3,7 +3,7 @@
 # Retreat schedule for February 2026
 
 Group check-ins
-* 10am Monday (Dan may be a little late, Deirdre is busy at 1pm)
+* 10am Monday (Dan may be a little late, Deirdre is busy at 1pm; Mao is busy 12-1:30)
 * 9:30am Tuesday
 * 10am Wed
 * 9:30am Thursday
