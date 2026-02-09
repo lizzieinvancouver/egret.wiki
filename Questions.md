@@ -5,6 +5,10 @@
 3. How similar are cues for seeds versus for leafout (juvenile vs adult)?
 
 In our meeting notes from Retreat Day 1, we have lots of related queries but they all fit within these 3 we think. 
+## New questions in February 2026
+
+* Temporal assembly of germination -- how synchronous are species over time and how does that change across environments?
+* Storage vs stratification: are they really different? 
 
 ## Some paper ideas from December 2025
 
