@@ -2,6 +2,11 @@
 
 # Retreat schedule for February 2026
 
+## 9 February 2026, 10am meeting
+* Review questions as a team -- any additional ones bubbling up?
+* Review potential new model -- see [issue #98](https://github.com/lizzieinvancouver/egret/issues/98), especially the functional form
+* Discuss USDA work -- issues 97 and 99 and next steps
+
 Group check-ins
 * 10am Monday (Dan may be a little late, Deirdre is busy at 1pm; Mao is busy 12-1:30)
 * 9:30am Tuesday
