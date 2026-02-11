@@ -9,7 +9,14 @@ Group check-ins upcoming:
 * 9:30am Thursday
 * TBA Friday before we check out (Deirdre can join maybe!)
 
-## 10 February 2026, 10 am meeting 
+## 11 February 2026, 10am meeting
+
+* Christophe has the provenance model running (we then spent a good chunk of the morning re-debating the additive structure of nested models, Christophe posted to Discord)
+* Mao is working on the USDA/EGRET data together model (some midge issues, argh)
+* Victor is working on the mixture-survival model
+* I was working on tracking down GBIF stuff. 
+
+## 10 February 2026, 10am meeting 
 
 * Morning check in followed by some work, then a 2pm departure and ... 5 hours later arrived in 'Pemberton' (which is 40 minutes north of Pemberton)
 
