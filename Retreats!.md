@@ -1,4 +1,4 @@
-# Next retreat is 9-13 February 2025!
+# Last retreat wass 9-13 February 2026!
 
 See also [git issue #93](https://github.com/lizzieinvancouver/egret/issues/93)
 
@@ -8,7 +8,7 @@ See also [git issue #93](https://github.com/lizzieinvancouver/egret/issues/93)
 
 [Useful link for team building exercises](https://www.sessionlab.com/library) and/or we can do slideshow karaoke
 
-# Last retreat was 25-30 July 2025!
+# Summer retreat 20225: 25-30 July
 
 * 25 July Friday -- on campus (booked Darwin room -- 303)
 * 26 July Saturday -- on campus (booked Darwin room -- 303)
