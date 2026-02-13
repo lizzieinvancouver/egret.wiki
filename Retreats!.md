@@ -1,4 +1,4 @@
-# Last retreat wass 9-13 February 2026!
+# Last retreat was 9-13 February 2026!
 
 See also [git issue #93](https://github.com/lizzieinvancouver/egret/issues/93)
 
