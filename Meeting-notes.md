@@ -2,12 +2,11 @@
 
 # Retreat schedule for February 2026
 
-Group check-ins upcoming: 
-* 2pm (ish) Monday
-* 9:30am Tuesday
-* 10am Wed
-* 9:30am Thursday
-* TBA Friday before we check out (Deirdre can join maybe!)
+## 13 February 2026, 10am meeting (last day!)
+
+* Christophe is making progress on the provenance models and trying to understand them
+* Victor is making progress on the new model for seed germination but seems sad about the quality of meta-analytic data
+* Mao has EGRET/USDA results -- whoo hooo! But the forcing results seem weird ... we plan to try EGRET only, USDA only and then both (and maybe do not z-score the predictors?)
 
 ## 11 February 2026, 10am meeting
 
