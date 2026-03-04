@@ -1,5 +1,11 @@
 # EGRET check-ins!
 
+## 4 March 2026
+* Mao is working on the USDA/EGRET model, it's going and next time she'll have even more visualizations! (And she will get it running on midge.) Deirdre will help.
+* Christophe has lovely provenance plots, he'll work on comparisons with a model without forcing and also work with Mao and Deirdre on understanding the model more. Whoo!
+* Lizzie is searching for maps ... 
+
+
 # Retreat schedule for February 2026
 
 ## 13 February 2026, 10am meeting (last day!)
