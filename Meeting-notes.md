@@ -1,5 +1,12 @@
 # EGRET check-ins!
 
+## Next meeting! 1 April 2026 at 10am PDT
+
+## 18 March 2026
+* Christophe has worked on the provenance model, it's basically done so he will work up methods and results for it
+* Mao is working with Deirdre on visualizing the egret/USDA output, we're still trying to interpret it and will await more plots
+* Victor is working on his more generative model, it's cool but the data still have [problems](https://github.com/lizzieinvancouver/egret/blob/main/analyses/figures/problems.pdf)
+
 ## 4 March 2026
 * Mao is working on the USDA/EGRET model, it's going and next time she'll have even more visualizations! (And she will get it running on midge.) Deirdre will help.
 * Christophe has lovely provenance plots, he'll work on comparisons with a model without forcing and also work with Mao and Deirdre on understanding the model more. Whoo!
