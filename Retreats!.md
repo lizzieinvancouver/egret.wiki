@@ -1,3 +1,7 @@
+# Mini on-campus retreat: 27-28 April 2026!
+* April 27: Darwin room (303) booked 8:30-5:30pm
+* April 28: Tony Sinclair room (225) booked 9-4pm
+
 # Last retreat was 9-13 February 2026!
 
 See also [git issue #93](https://github.com/lizzieinvancouver/egret/issues/93)
