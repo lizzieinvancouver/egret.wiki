@@ -1,6 +1,15 @@
 # EGRET check-ins!
 
-## Next meeting! 1 April 2026 at 10am PDT
+## Next meeting! X April 2026 at 10am PDT
+
+## 1 April 2026 (Lizzie and Dan not present)
+
+* Christophe has worked on the methods/results (for provenance stuff). He is almost done
+* Mao has worked on the USDA vs EGRET project. She found that some response valus are between 0 and 1, some are between 0 and 100 (explaining the weird plot we had on the 18 March, with observations around 0.001).
+She thinks the issue likely comes from USDA, will check and clean! 
+She is also wondering how to manage experimental conditions where chlling temp. is below our threshold. She had this example of a study that did chilling at -20degC (with different duration), which we do not consider as chilling (so everything is set at chillingDuration = 0, but the conditions still differed, as it was 10 days at -20degC, or 30 days at -20degC, etc...). She will create an issue about it
+* Victor presented his new model and the associated retrodictive checks, and we discussed briefly about potential chilling/forcing effects
+* Deirdre had already a lot of stuff on her plate! GO DEIRDRE! 
 
 ## 18 March 2026
 * Christophe has worked on the provenance model, it's basically done so he will work up methods and results for it
