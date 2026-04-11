@@ -1,6 +1,6 @@
 # EGRET check-ins!
 
-## Next meeting! X April 2026 at 10am PDT
+## Next meeting! 15 April 2026 at 10am PDT
 
 ## 1 April 2026 (Lizzie and Dan not present)
 
