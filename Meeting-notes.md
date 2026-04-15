@@ -1,6 +1,20 @@
 # EGRET check-ins!
 
-## Next meeting! 15 April 2026 at 10am PDT
+## Next meeting... is a mini-retreat! 27-28 April 2026
+
+## 15 April 2026 (Lizzie not available)
+
+* Christophe updated methods/results for the provenance project
+* Mao ran the EGRET feat. USDA model again, after correcting the error identified two weeks ago (both datasets were not on the same scale)
+
+Tasks before mini-retreat:
+* Victor plans to run stuff before the retreat so we can discuss results (+ check some weird datasets he has discarded)
+* Deirdre will help Christophe outlining/writing the general methods of EGRET
+* Christophe will add some stuff about the model in the provenance methods (what are the parameters?, how are they partially pooled?)
+* Christophe will make more provenance figures: one to compare scales of both populaton models (sigma_species vs sigma_provenance), and some retrodictive checks to see whether the species- and provenance-specific parameters we obtain make sense (maybe compare two different species with different response to forcing and chilling, including one with some provenance effect?)
+* Mao will add more figures to the EGRET feat. USDA project, including some carefully designed retrodictive checks that will help us interpreting the results during the mini-retreat
+
+* Dan, Lizzie, do you need tasks?
 
 ## 1 April 2026 (Lizzie and Dan not present)
 
