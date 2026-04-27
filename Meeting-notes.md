@@ -1,6 +1,12 @@
 # EGRET check-ins!
 
-## Next meeting... is a mini-retreat! 27-28 April 2026
+## Mini-retreat! Day 1: 27 April 2026
+* Lizzie got some distribution maps (for about 200K species); Ken will help grab the species we have in EGRET/USDA
+* Deirdre feels out of the loop; she worked on the methods and will now help Mao with ...
+* Visualizing and understanding the new USDAEGRET model results! (Plots with lines and uncertainty and predictions, and check the species with weird predictions)
+* Christophe is working on retrodictive checks for the provenance model
+* Victor is working on model for EGRET, starting with no predictors other than time ... based on this Lizzie suggests a new concept paper: __The end is not nigh! New suggestions for germination studies__ (first, let them run for more than 30 d)
+
 
 ## 15 April 2026 (Lizzie not available)
 
