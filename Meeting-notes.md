@@ -1,5 +1,11 @@
 # EGRET check-ins!
 
+## Mini-retreat! Day 2: 28 April 2026 morning meeting
+
+- Discussing when to start climate affecting seeds; Dan mentioned that winter annuals germinate in the fall (Dan will update the issue) 
+- We also talked about Victor's model [I put notes here](https://github.com/lizzieinvancouver/egret/issues/111)
+- And the budseed model! It's cool. Deirdre will see how it compares to OSPREE. 
+
 ## Mini-retreat! Day 1: 27 April 2026
 * Lizzie got some distribution maps (for about 200K species); Ken will help grab the species we have in EGRET/USDA
 * Deirdre feels out of the loop; she worked on the methods and will now help Mao with ...
