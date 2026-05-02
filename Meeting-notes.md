@@ -1,5 +1,7 @@
 # EGRET check-ins!
 
+## Next update -- virtual, post updates by 13 May 2026 here (next in-person is 3 June at 10am PDT)
+
 ## Mini-retreat! Day 2: 28 April 2026 morning meeting
 
 - Discussing when to start climate affecting seeds; Dan mentioned that winter annuals germinate in the fall (Dan will update the issue) 
