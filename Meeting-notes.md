@@ -1,8 +1,8 @@
 # EGRET check-ins!
 
 ## Next update -- virtual, post updates by 13 May 2026 here (next in-person is 3 June at 10am PDT)
-Christophe: I finalized some retrodictive checks for the [provenance model](https://github.com/lizzieinvancouver/egret/issues/107)
-Ken: Made species richness figures
+* Christophe: I finalized some retrodictive checks for the [provenance model](https://github.com/lizzieinvancouver/egret/issues/107)
+* Ken: Made species richness figures
 
 ## Mini-retreat! Day 2: 28 April 2026 morning meeting
 
