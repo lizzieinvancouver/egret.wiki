@@ -1,8 +1,17 @@
 # EGRET check-ins!
 
-## Next update -- virtual, post updates by 13 May 2026 here (next in-person is 3 June at 10am PDT)
+## Next updates: 17 June (led by Mao), 8 July (led by Victor), 22 July (Lizzie is back!) at 10am PT
+
+## In-person on 3 June 2026
+* Ken found some crazy maps, and we only have 136 species... we should check what is missing
+* Christophe and Mao are plotting the beta model, we're giving up on Mike's f(x) for now ... 
+* Victor's model looks promising
+* Lizzie has failed to scrape data (even with AI assistance) but Ken gave her a hint so she will try again
+
+## Virtual!  13 May 2026 here (next in-person is 3 June at 10am PDT)
 * Christophe: I finalized some retrodictive checks for the [provenance model](https://github.com/lizzieinvancouver/egret/issues/107)
 * Ken: Made species richness figures
+
 
 ## Mini-retreat! Day 2: 28 April 2026 morning meeting
 
