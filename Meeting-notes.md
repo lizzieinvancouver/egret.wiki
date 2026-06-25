@@ -2,6 +2,15 @@
 
 ## Next updates: 17 June (led by Mao), 8 July (led by Victor), 22 July (Lizzie is back!) at 10am PT
 
+## 17th June
+
+* Victor is working on multispecies model
+* Ken is working on 'what has the largest effect'
+* Christophe and Mao should discuss together about retrodictions (logit etc.)
+* Deirdre has downloaded soil temp. data, will then check soil moisture
+* Dan doesn't need tasks
+* Lizzie is looking maps, we might need to build our own SDMs
+
 ## In-person on 3 June 2026
 * Ken found some crazy maps, and we only have 136 species... we should check what is missing
 * Christophe and Mao are plotting the beta model, we're giving up on Mike's f(x) for now ... 
