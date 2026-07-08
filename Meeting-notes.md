@@ -2,6 +2,13 @@
 
 ## Next updates: 17 June (led by Mao), 8 July (led by Victor), 22 July (Lizzie is back!) at 10am PT
 
+## 8 July
+* Mao worked on retrodictive checks on the seed bud model
+* Deirdre got access to Midge again and will check the model output soon
+* Ken worked on which treatment has the biggest effect 
+* Victor worked on multi species model and still runs into HMC geometry issues. The retrodictive checks are the same though
+* Christophe met with Mao, but didn't update the retrodictive checks yet
+
 ## 17th June
 
 * Victor is working on multispecies model
