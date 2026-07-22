@@ -2,14 +2,14 @@
 
 ## Next updates: We'll try to schedule a 1-2 day full day meeting in August!
 
-## 22 July
+## 22 July 2026
 * Deirdre is waiting on the Copernicus server for data; it's slow so she would like a new task
 * Mao is done visualizing the model and needs a new task
 * Christophe is done with the provenance model and needs a new task
 * Ken could use a more data related task
 * Lizzie needs to finish her task 
 
-## 8 July
+## 8 July 2026
 * Mao worked on retrodictive checks on the seed bud model
 * Deirdre got access to Midge again and will check the model output soon
 * Ken worked on which treatment has the biggest effect 
