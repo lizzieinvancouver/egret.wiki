@@ -1,6 +1,13 @@
 # EGRET check-ins!
 
-## Next updates: 17 June (led by Mao), 8 July (led by Victor), 22 July (Lizzie is back!) at 10am PT
+## Next updates: We'll try to schedule a 1-2 day full day meeting in August!
+
+## 22 July
+* Deirdre is waiting on the Copernicus server for data; it's slow so she would like a new task
+* Mao is done visualizing the model and needs a new task
+* Christophe is done with the provenance model and needs a new task
+* Ken could use a more data related task
+* Lizzie needs to finish her task 
 
 ## 8 July
 * Mao worked on retrodictive checks on the seed bud model
