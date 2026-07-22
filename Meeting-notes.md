@@ -12,7 +12,7 @@
 After the meeting Lizzie went through issues....
 * First, we could probably go through all the issues and close some together (and Victor could probably close some alone or with someone)
 * For new tasks, Deirdre is tracking down the budseed model work and following up; I also asked her about #112
-* For new tasks, Christophe is writing up methods/results for provenance model and I asked about #51
+* For new tasks, Christophe is writing up methods/results for provenance model and I asked about #51 and I asked for help on #113
 * For Mao, I think she could work up methods for USDA EGRET model (mentioned in issue #97) and I asked her about #54, #91, #52
 
 
