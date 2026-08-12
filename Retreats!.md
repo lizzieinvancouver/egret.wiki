@@ -1,3 +1,10 @@
+# Next retreat!
+29 September to 2 October 2026 (departing late 29 September and returning late 2 October) 
+
+# Mini on-campus retreat: 11-12 August 2026!
+* August 11: BRC 316 -- freezing cold
+* August 12: BRC 303
+
 # Mini on-campus retreat: 27-28 April 2026!
 * April 27: Darwin room (303) booked 8:30-5:30pm -- first group meeting at 9:30am
 * April 28: Tony Sinclair room (225) booked 9-4pm
