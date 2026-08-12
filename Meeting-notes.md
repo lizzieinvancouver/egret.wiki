@@ -1,6 +1,31 @@
 # EGRET check-ins!
 
-## Next updates: We'll try to schedule a 1-2 day full day meeting in August!
+## 11-12 August 2026 -- mini on-campus retreat
+
+### What did people do?
+* We're trying to write up and close out methods on #51 (provenance, Christophe) and #97 (USDA and OSPREE, Mao).
+* Ken is working on #115 (storage vs strat)
+* Biggest effect: #91 -- Lizzie (slower partner) and Mao
+* Christophe reviewed Michigan books and is working on #113. 
+* Deirdre is working on merging fully the egret/usda and ospree models (#108) and 
+#82 (ERA-5 data pulling)
+* Victor is working on `A more 'generative' model of seed germination' (#103) and see also Discord post!
+
+### There was issue closing!
+Closed: 54, 91, 52, 112 before the retreat!
+
+Closed by Lizzie at the retreat: 
+* #28 (clean percent response variables down to one (or two) values as needed (includes time course plots)
+* #33 (decide on our main response variables!)
+* #38 (clean up colnames universally!
+
+Closed by Victor! #92 (Abundant-0s model)
+
+Some Lizzie thought could be closed, maybe, but by Victor:
+#90 (retrodictive check); #94 (Visual inspection, before modeling)
+
+Some Lizzie thought could be closed, maybe, but by Christophe:
+#105 and #107
 
 ## 22 July 2026
 * Deirdre is waiting on the Copernicus server for data; it's slow so she would like a new task
