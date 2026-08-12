@@ -1,5 +1,10 @@
 # EGRET check-ins!
 
+## Next check-ins
+* 26 August at 11am PT (2pm ET)
+* 9 September at 10:30am PT (1:30 ET) 
+* 23 September at 10:30am PT (1:30 ET) 
+
 ## 11-12 August 2026 -- mini on-campus retreat
 
 ### What did people do?
