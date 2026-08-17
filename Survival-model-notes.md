@@ -1,0 +1,1 @@
+- allow germination to start before forcing if chilling (with moisture) happened before. In this case for some seeds the chilling tmep. served as some forcing
