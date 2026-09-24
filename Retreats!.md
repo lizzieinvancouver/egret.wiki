@@ -4,7 +4,7 @@
 * 29 September: 7:30pm ferry to Saturna (arrive 9:57pm if on-time)
 * 30 September: 10am check-in
 * 1 October: 10am check-in
-* 2 October: 10am check-in; 4:35pm ferry to mainland (arrive ferry terminal at 6:55pm if ontime)
+* 2 October: 10am check-in; 4:35pm ferry to mainland (arrive ferry terminal at 6:55pm if on-time)
 
 # Mini on-campus retreat: 11-12 August 2026!
 * August 11: BRC 316 -- freezing cold
