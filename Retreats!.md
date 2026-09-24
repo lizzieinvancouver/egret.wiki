@@ -1,6 +1,11 @@
 # Next retreat!
 29 September to 2 October 2026 (departing late 29 September and returning late 2 October) 
 
+* 29 September: 7:30pm ferry to Saturna
+* 30 September: 10am check-in
+* 1 October: 10am check-in
+* 2 October: 10am check-in; 4:35pm ferry to mainland (arrive ferry terminal at 6:55pm if ontime)
+
 # Mini on-campus retreat: 11-12 August 2026!
 * August 11: BRC 316 -- freezing cold
 * August 12: BRC 303
