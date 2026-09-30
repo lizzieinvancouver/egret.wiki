@@ -1,5 +1,26 @@
 # EGRET check-ins!
 
+## Retreat! 30 September to 2 October
+
+## Morning meeting: 30 September 
+Deirdre 
+- is working on ERA-5 Land data -- see issues 82 and 106 for updates 
+- and the seedCues model (see note below for Dan to help on this) 
+
+* What is our soil moisture threshold for chilling? (New issue #118)
+
+Christophe (issue 117) 
+	- Working on when seeds disperse (fail on seed drop data from books, 117)
+	- See issue for updates from today 
+
+Ken is working on storage/stratification and going through his decision rules
+
+Mao is working biggest effect size (scarification) 
+	- She ran a model! She is going to update the issue (95) and then plot more of the model output and change to logistic regression. 
+
+Victor is working on germination model (103, see updates in issue)
+
+
 ## Next check-ins
 * 26 August at 11am PT (2pm ET)
 * 9 September at 10:30am PT (1:30 ET) 
