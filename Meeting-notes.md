@@ -1,6 +1,6 @@
 # EGRET check-ins!
 
-## Retreat! 30 September to 2 October
+## Retreat! 30 September to 2 October 2026 with special guest star, Rubén
 
 ## Morning meeting: 30 September 
 **Deirdre** 
