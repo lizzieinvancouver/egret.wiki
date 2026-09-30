@@ -7,7 +7,7 @@
 - is working on ERA-5 Land data -- see issues 82 and 106 for updates 
 - and the seedCues model (see note below for Dan to help on this) 
 
-* What is our soil moisture threshold for chilling? (New issue #118)
+**Dan**: What is our soil moisture threshold for chilling? (New issue #118)
 
 **Christophe** (issue 117) 
 - Working on when seeds disperse (fail on seed drop data from books, 117)
