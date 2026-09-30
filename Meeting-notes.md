@@ -9,6 +9,8 @@
 
 **Dan**: What is our soil moisture threshold for chilling? (New issue #118)
 
+**Lizzie:** tried to pass off a task to Dan but it has been passed back. 
+
 **Christophe** (issue 117) 
 - Working on when seeds disperse (fail on seed drop data from books, 117)
 - See issue for updates from today 
