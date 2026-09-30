@@ -8,4 +8,4 @@ We obviously have Baskin and Baskin and the one by Willis, Rubén also pointed o
 And then this by Angela Moles (we should definitely check her work):
 * [Tropical plants do not have narrower temperature tolerances, but are more at risk from warming because they are close to their upper thermal limits](https://onlinelibrary.wiley.com/doi/full/10.1111/geb.13117)
 
-Feel free to add more!
+_Feel free to add more!_
