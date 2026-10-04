@@ -1,5 +1,15 @@
 # EGRET check-ins!
 
+## Upcoming check-ins (10:30am PT)
+Starting 1 November I think there are **only TWO hours between ET and Vancouver PT** since BC is giving up on DST. 
+
+* 14 October 
+* 21 October
+* 4 November (Lizzie is away)
+* 18 November
+* 2 December
+* 16 December
+
 ## Retreat! 30 September to 2 October 2026 with special guest star, Rubén
 
 ## Morning meeting: 30 September 
