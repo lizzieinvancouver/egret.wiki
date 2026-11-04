@@ -1,5 +1,13 @@
 # EGRET check-ins!
 
+## 4 November 2026 (not sure where are 14-21 Oct. ones)
+
+* Deirdre is SAD. She got way more divergences with Mike's code. It could be phylogeny, if she didnt' adapt the cov. matrix.
+We think we should take a step back and check whether the previous model indexing was actually wrong. Maybe adding some print statements would help? It shouldn't be too difficult to check what Stan is doing and check whether the indices match...
+* Ken has no update but we love Ken
+* Mao: did some prior checks on the "USDA :handshake: EGRET" model, but no plots to show. Ran the model, and the plot we looked at showed no evidence of prior _vs_ posterior tension except for intercept-related parameters. She didn't have the same init. issue as Christophe... but then we checked an  the model was weirdly initialized at 0 for most parameters! So she will run the model again with different priors and defult initialization
+* Victor: Christophe issue is due to high value of some covariates. If you change the unit from week to month to avoid the initialization to fail, it solves the problem. If we want to keep unit of week, we could just initialize from the prior (I think it makes total sense, especially if Christophe did a proper prior predictive check). + There are stuff happening on Discord, I'm hoping to fix the ridge one day
+
 ## Upcoming check-ins (10:30am PT)
 Starting 1 November I think there are **only TWO hours between ET and Vancouver PT** since BC is giving up on DST. 
 
